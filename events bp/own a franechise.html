@@ -1,0 +1,457 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>House of Candy</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #fff;
+      padding: 20px;
+    }
+
+    nav ul {
+      list-style-type: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+    }
+
+    .content {
+      width: 80%;
+    }
+
+    nav ul li {
+      position: relative;
+    }
+
+    nav ul li a {
+      display: block;
+      color: black;
+      padding: 14px 20px;
+      text-decoration: none;
+    }
+
+    nav ul li a:hover {
+      background-color: #555;
+    }
+
+    .dropdown-content {
+      display: none;
+      position: absolute;
+      background-color: #444;
+      min-width: 200px;
+      z-index: 1;
+      top: 100%;
+      left: 0;
+    }
+
+    .dropdown-content a {
+      padding: 12px 16px;
+      color: white;
+      text-decoration: none;
+      display: block;
+    }
+
+    .dropdown-content a:hover {
+      background-color: #666;
+    }
+
+    .dropdown:hover .dropdown-content {
+      display: block;
+    }
+
+    .min-navbar {
+      display: flex;
+      justify-content: space-between;
+      background-color: rgb(236 236 236);
+      align-items: center;
+    }
+
+    .navbar {
+      background: greenyellow;
+      padding: 15px;
+      color: white;
+      font-size: 20px;
+      height: 30px;
+      text-align: center; 
+    }
+
+    .logo img {
+      height: 60px;
+      padding: 10px;
+    }
+
+    .icons {
+      font-size: 1.3rem;
+      text-align: center;
+      padding: 5px 0;
+    }
+
+    @media (max-width: 768px) {
+      nav ul {
+        flex-direction: column;
+      }
+
+      .footer-columns {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+
+      .footer-column {
+        width: 100%;
+      }
+    }
+
+    .heading h1 {
+      color: red;
+      text-align: center;
+    }
+
+    form {
+      max-width: 800px;
+      margin: auto;
+    }
+
+    label {
+      display: block;
+      font-weight: bold;
+      margin-top: 20px;
+    }
+
+    input, select, textarea {
+      width: 100%;
+      padding: 10px;
+      margin-top: 5px;
+      background-color: #f2f2f2;
+      border: 1px solid #ddd;
+      border-radius: 4px;
+    }
+
+    .row {
+      display: flex;
+      gap: 20px;
+    }
+
+    .row > div {
+      flex: 1;
+    }
+
+    button {
+      margin-top: 20px;
+      padding: 10px 20px;
+      background-color: #1c0e0b;
+      color: white;
+      border: none;
+      border-radius: 4px;
+      cursor: pointer;
+    }
+
+    .franchise-section {
+      text-align: center;
+      padding: 80px 20px 40px;
+    }
+
+    .franchise-section h1 {
+      font-size: 42px;
+      font-weight: 600;
+      letter-spacing: 1px;
+      margin-bottom: 30px;
+    }
+
+    .franchise-section p {
+      font-size: 16px;
+      max-width: 900px;
+      margin: 0 auto;
+      line-height: 1.6;
+    }
+
+    .footer-container {
+      background-color: #800040; 
+      color: white;
+      padding: 20px;
+    }
+
+    .footer-columns {
+      display: flex;
+      justify-content: space-around;
+      flex-wrap: wrap; 
+    }
+
+    .footer-column h3 {
+      margin-bottom: 10px;
+    }
+
+    .footer-column ul {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+
+    .footer-column li {
+      margin-bottom: 5px;
+    }
+
+    .newsletter {
+      display: flex;
+      align-items: center;
+    }
+
+    .newsletter input[type="email"] {
+      padding: 8px;
+      border: 1px solid #ccc;
+      border-radius: 5px 0 0 5px;
+    }
+
+    .newsletter button {
+      padding: 8px 15px;
+      background-color: transparent;
+      color: white;
+      border: 1px solid #ccc;
+      border-left: none;
+      border-radius: 0 5px 5px 0;
+      cursor: pointer;
+    }
+
+    .social-icons {
+      display: flex;
+    }
+
+    .social-icons a {
+      display: inline-block;
+      width: 30px;
+      height: 30px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+      text-align: center;
+      line-height: 30px;
+      margin-right: 5px;
+      text-decoration: none;
+      color: white;
+      font-size: 18px;
+    }
+
+    .copyright {
+      text-align: center;
+      padding-top: 10px;
+    }
+
+    .images img {
+      display: block;
+      max-width: 100%;
+      margin: auto;
+      padding: 20px 0;
+    }
+   
+  </style>
+</head>
+<body>
+
+  <div class="navbar">Use code 'FAB10' & get FLAT 10% OFF* on min. purchase of ₹999/- Learn more</div>
+
+  <div class="min-navbar">
+    <div class="logo">
+      <img src="/banner/logo  house of canday.avif" alt="House of candy">
+    </div>
+    <div class="content">
+      <nav>
+        <ul>
+          <li><a href="./project.html">Home</a></li>
+          <li class="dropdown">
+            <a href="#">Buy Candy</a>
+            <div class="dropdown-content">
+              <a href="./buy candy.html">All candy</a>
+              <a href="./new arrivals.html">New Arrivals</a>
+              <a href="./bestsellers.html">Bestseller</a>
+              <a href="./crazy candies.html">Crazy Candy</a>
+              <a href="./lollipops.html">Lollipops</a>
+              <a href="./chocolates.html">Chocolates</a>
+              <a href="./combos.html">Combos</a>
+            </div>
+          </li>
+          <li><a href="./giftboxes.html">Gift Boxes</a></li>
+          <li><a href="./merchandise.html">Merchandise</a></li>
+          <li><a href="./order in bulk.html">Order in Bulk 20% OFF</a></li>
+          <li><a href="./gift voucher.html">Gift Voucher</a></li>
+          <li class="dropdown">
+            <a href="#">Events</a>
+            <div class="dropdown-content">
+              <a href="./events bp.html">Birthday Parties</a>
+              <a href="./events bs.html">Baby Showers</a>
+              <a href="./events ce.html">Corporate Events</a>
+            </div>
+          </li>
+          <li><a href="./own-a-franchise.html">Own a Franchise</a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="icons">
+      <i class="fa-solid fa-magnifying-glass"></i>
+      <i class="fa-regular fa-user"></i>
+      <i class="fa-solid fa-cart-shopping"></i>
+    </div>
+  </div>
+
+  <div class="heading">
+    <h1>OWN A FRANCHISE</h1>
+  </div>
+
+  <div class="images">
+    <img src="/own a franchise/house of candy.webp" alt="House of Candy Franchise">
+  </div>
+
+  <h2>Contact us</h2>
+  <form id="contactForm">
+    <div class="row">
+      <div>
+        <label for="name">Name </label>
+        <input type="text" id="name" name="name" required />
+      </div>
+      <div>
+        <label for="phone">Phone </label>
+        <input type="tel" id="phone" name="phone" required />
+      </div>
+    </div>
+
+    <div class="row">
+      <div>
+        <label for="email">Email </label>
+        <input type="email" id="email" name="email" required />
+      </div>
+      <div>
+        <label for="city">City </label>
+        <input type="text" id="city" name="city" required />
+      </div>
+    </div>
+
+    <div class="row">
+      <div>
+        <label for="state">State </label>
+        <input type="text" id="state" name="state" required />
+      </div>
+      <div>
+        <label for="country">Country</label>
+        <select id="country" name="country">
+          <option value="India">India</option>
+          <option value="USA">USA</option>
+          <option value="UK">UK</option>
+          <option value="Other">Other</option>
+        </select>
+      </div>
+    </div>
+
+    <label for="message">Message </label>
+    <textarea id="message" name="message" rows="4" required placeholder="Message"></textarea>
+
+    <label for="budget">Budget </label>
+    <select id="budget" name="budget" required>
+      <option value="">Please select</option>
+      <option value="Below 1 Lakh">Below 1 Lakh</option>
+      <option value="1-5 Lakhs">1-5 Lakhs</option>
+      <option value="5-10 Lakhs">5-10 Lakhs</option>
+      <option value="Above 10 Lakhs">Above 10 Lakhs</option>
+    </select>
+
+    <label for="timeline">How soon are you looking to open the store? *</label>
+    <input type="text" id="timeline" name="timeline" required />
+
+    <button type="submit">Submit</button>
+  </form>
+
+  <section class="franchise-section">
+    <h1>A DELICIOUS FRANCHISE OPPORTUNITY</h1>
+    <p>
+      We are looking for Franchise on a pan-India basis. Good locations can be either in malls or at a high street location.
+      So if you have a good location, and want the luxury of running your own business, then look no further.
+      <br>This is a fun business to be in.
+    </p>
+  </section>
+
+  <div class="footer-container">
+    <div class="footer-columns">
+      <div class="footer-column">
+        <h3>MAIN MENU</h3>
+        <ul>
+          <li>Home</li>
+          <li>Buy Candy</li>
+          <li>Crazy Candies</li>
+          <li>Merchandise</li>
+          <li>Special Orders</li>
+          <li>Events</li>
+          <li>Own a Franchise</li>
+          <li>Store Locator</li>
+        </ul>
+      </div>
+      <div class="footer-column">
+        <h3>EVENTS</h3>
+        <ul>
+          <li>Birthday Parties</li>
+          <li>Baby Showers</li>
+          <li>Company Events</li>
+          <li>Custom Packaging</li>
+          <li>Wedding Gifts</li>
+          <li>Bulk Orders</li>
+        </ul>
+      </div>
+      <div class="footer-column">
+        <h3>CUSTOMER SERVICE</h3>
+        <ul>
+          <li>About Us</li>
+          <li>FAQ</li>
+          <li>Contact us</li>
+          <li>Return Policies</li>
+          <li>Privacy Policies</li>
+          <li>Blog</li>
+          <li>Store Locator</li>
+          <li>News</li>
+          <li>Terms & Conditions</li>
+          <li>Media Mentions</li>
+        </ul>
+      </div>
+      <div class="footer-column">
+        <h3>SIGNUP FOR OUR NEWSLETTER</h3>
+        <div class="newsletter">
+          <input type="email" placeholder="Your e-mail">
+          <button>></button>
+        </div>
+      </div>
+      <div class="footer-column">
+        <h3>STAY CONNECTED</h3>
+        <div class="social-icons">
+          <a href="https://www.facebook.com/houseofcandyin"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="https://www.instagram.com/houseofcandyindia/"><i class="fa-brands fa-instagram"></i></a>
+          <a href="https://www.youtube.com/channel/UCZk0kjAE1C4V2ZuxtM8Lt0A"><i class="fa-brands fa-youtube"></i></a>
+        </div>
+      </div>
+    </div>
+    <div class="copyright">
+      © House Of Candy
+    </div>
+  </div>
+
+  <script>
+    document.getElementById("contactForm").addEventListener("submit", function(e) {
+      e.preventDefault();
+      const data = {
+        name: document.getElementById("name").value,
+        phone: document.getElementById("phone").value,
+        email: document.getElementById("email").value,
+        city: document.getElementById("city").value,
+        state: document.getElementById("state").value,
+        country: document.getElementById("country").value,
+        message: document.getElementById("message").value,
+        budget: document.getElementById("budget").value,
+        timeline: document.getElementById("timeline").value,
+      };
+      console.log("Form Submitted:", data);
+      alert("Thank you! Your message has been submitted.");
+      this.reset();
+    });
+  </script>
+</body>
+</html>

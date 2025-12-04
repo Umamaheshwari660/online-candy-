@@ -1,0 +1,1141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>House of Candy</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <style>
+    
+   /* navbar */  
+   .navbar {
+  background-color: #1bf52d;
+  color: white;
+  text-align: center;
+  padding: 10px;
+  font-family: 'Segoe UI', sans-serif;
+  font-size: 16px;
+  
+}
+
+.navbar a {
+  color: #fff;
+  text-decoration: underline;
+}
+
+/* Main navbar */
+.min-navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: #dad7d7;
+  padding: 10px 20px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  font-size: 14px;
+}
+
+/* Logo */
+.logo img {
+  height: 30px;
+}
+
+/* Navigation */
+nav ul {
+  display: flex;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+nav ul li {
+  position: relative;
+  margin: 0 15px;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: #333;
+  padding: 8px 12px;
+  font-weight: 500;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+nav ul li a:hover {
+  color: #ff3399;
+}
+
+/* Dropdown menu */
+.dropdown-content {
+  display: none;
+  position: absolute;
+  background-color: #fff;
+  box-shadow: 0px 4px 6px rgba(0,0,0,0.1);
+  min-width: 160px;
+  z-index: 999;
+  
+}
+
+.dropdown-content a {
+  display: block;
+  padding: 10px;
+  text-decoration: none;
+  color: #333;
+  font-size: 14px;
+}
+
+.dropdown-content a:hover {
+  background-color: #f0f0f0;
+  color: #ff3399;
+}
+
+.dropdown:hover .dropdown-content {
+  display: block;
+}
+
+/* Icons */
+.icons {
+  display: flex;
+  gap: 20px;
+  font-size: 18px;
+  color: #333;
+  cursor: pointer;
+}
+
+.icons i:hover {
+  color: #ff3399;
+}
+
+    /* navbar close */
+
+    
+    /* slide show */
+  .slideshow{
+    max-width: 80%;
+     height: 600px;
+     /* margin-bottom: 50px; */
+    }
+
+    .slide {
+      position: absolute;
+      top: 65px;
+      left: 0;
+      width: 100%;
+      height: 70%;
+      object-fit: cover;
+      opacity: 0;
+      animation: fade 8s infinite;
+      z-index: 0;
+      padding-top: 5%;
+    }
+
+    .slide1 { animation-delay: 0s; }
+    .slide2 { animation-delay: 4s; }
+    .slide3 { animation-delay: 6s; }
+    .slide4 { animation-delay: 8s; }
+
+    @keyframes fade {
+      0% { opacity: 0; }
+      5% { opacity: 1; }
+      25% { opacity: 1; }
+      30% { opacity: 0; }
+      100% { opacity: 0; }
+    }
+
+.tabs-nav{
+  /* border: 1px solid #000; */
+  width: 20%;
+  margin: 0 auto;
+  text-align: center;
+  padding: 10px 0;
+  /* border-bottom: 2px solid red; */
+
+}
+
+.tabs-nav button,a{
+  text-transform: uppercase;
+  font-size: 1em;
+  border-style: none;
+  background-color: transparent;
+  /* border-bottom: 2px solid red; */
+  margin-right: 15px;
+  text-decoration: none;
+  color: rgb(177, 64, 64);
+}
+
+        .icons {
+            text-align: center;
+            padding: 10px;
+        }
+        .icons i {
+            margin: 0 10px;
+            font-size: 24px;
+        }
+        .heading h1{
+            color: rgb(240, 99, 99);
+            text-align: center;
+        }
+        .heading1 h1{
+          text-align: center;
+          color: rgb(215, 102, 102);
+        }
+        .newarrivals-container,img{
+                width: 20vw;
+        }
+        .newarrivals-container{
+            display: flex;
+            gap: 50px;    
+        }
+
+        .box1,.box2,.box3{
+          margin: 0 auto;
+          width: 150px;
+        }
+       .box1,.box2,.box3 
+         a{
+        text-transform: capitalize;
+
+        border: 1px solid #b7037e;
+        background: rgb(86 17 42);
+        color: #fff;
+        text-align: center;
+        padding: 20px;
+
+       }
+         .heading,.heading h1,.heading h2{
+          text-align: center;
+          color: rgb(236, 121, 121);
+
+         } 
+
+    .logo{
+      /* border: 1px solid #000; */
+      width: 150px;
+
+    }
+    .logo img{
+      width: 100px;
+      padding: 10px 30px;
+
+    }
+    /* add to cart start */
+    .image1{
+      /* background-image: url("/shop by collection/new arrivals1.webp"); */
+      background-image: url("/shop by collection/bestsellers2.webp");
+      /* background-image: url("/shop by collection/marshmallow3.webp"); */
+      background-image: url("/shop by collection/chocolates.html");
+      transition: 2s;
+      width: 400px;  
+    }
+
+/* Main image grid layout: 4 columns */
+.images, .images1 {
+  display: grid;
+  grid-template-columns: auto auto auto auto; /* Four columns */
+  gap: 20px;
+  padding: 30px;
+  background-color: #fff;
+}
+
+/* Individual product card */
+.images div, .images1 div {
+  position: relative;
+  text-align: center;
+  border: 1px solid #e0e0e0;
+  padding: 15px;
+  border-radius: 12px;
+  background-color: #fefefe;
+  overflow: hidden;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.images div:hover, .images1 div:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+}
+
+/* Product images */
+.main-img, .hover-img {
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+  display: block;
+  transition: opacity 0.3s ease;
+}
+.hover-img {
+  position: absolute;
+  top: 15px;
+  left: 15px;
+  right: 15px;
+  opacity: 0;
+  z-index: 1;
+}
+
+/* Image switch on hover */
+.images div:hover .hover-img,
+.images1 div:hover .hover-img {
+  opacity: 1;
+}
+.images div:hover .main-img,
+.images1 div:hover .main-img {
+  opacity: 0;
+}
+
+/* Add to Cart button */
+.add-to-cart {
+  margin-top: 10px;
+  padding: 8px 16px;
+  background-color: #ff4d4d;
+  color: #fff;
+  border: none;
+  border-radius: 25px;
+  cursor: pointer;
+  font-weight: bold;
+  z-index: 2;
+  position: relative;
+  transition: background-color 0.3s ease;
+}
+
+.add-to-cart:hover {
+  background-color: #d40000;
+}
+
+/* Product name */
+.images p, .images1 p {
+  margin: 12px 0 5px;
+  font-size: 15px;
+  font-weight: 500;
+  color: #333;
+}
+
+/* Price */
+.images h5, .images1 h5 {
+  margin: 0;
+  font-size: 16px;
+  color: #000;
+  font-weight: bold;
+}
+
+/* Zoom effect for "shop by collection" */
+.zoom {
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+  transition: transform 0.3s ease;
+}
+
+.zoom:hover {
+  transform: scale(1.05);
+}
+
+/* Heading styling */
+.heading1 h1 {
+  text-align: center;
+  margin: 30px 0 20px;
+  font-size: 28px;
+  color: #333;
+}
+
+/* Custom card for "Show More" link */
+.custom-card {
+  text-align: center;
+  margin: 20px 0;
+}
+
+.custom-card a {
+  text-decoration: none;
+  background-color: #ff4d4d;
+  color: #fff;
+  padding: 10px 25px;
+  border-radius: 30px;
+  font-weight: bold;
+  transition: background-color 0.3s ease;
+}
+
+.custom-card a:hover {
+  background-color: #cc0000;
+}
+
+
+
+
+    .images,.images1 {
+        display: flex;
+        gap: 40px;
+        flex-wrap: wrap;
+         border: 1px solid #000; 
+         justify-content: space-between;
+        grid-template-columns: auto auto auto auto;
+       
+    } 
+    .zoom:hover{
+      width: 250px;
+      transition: 2s;
+      opacity: 10px;
+    }
+    .images1 .zoom{
+      height: 250px;
+      border-radius: 10px;
+     }
+
+    .images div,.images1 div {
+        position: relative;
+        width: 200px; /* Set image size */
+        height: 200px;
+        overflow: hidden;
+        text-align: center;
+        margin-right: 50px;
+    }
+    .images div img , .images1 div img{
+        width: 100%;
+        height: 200px;
+        object-fit: cover;
+        transition: opacity 0.3s ease;
+        display: block;
+        position: absolute;
+        top: 0;
+        left: 0;
+    }
+
+    .images div img.hover-img,.images1 div img.hover-img  {
+        opacity: 0;
+        z-index: 1;
+    }
+
+    .images div:hover img.hover-img,.images1 div:hover img.hover-img {
+        opacity: 1;
+    }
+
+    .images div:hover img.main-img,.image div:hover img.main-img {
+        opacity: 0;
+    }
+
+    .add-to-cart {
+        position: absolute;
+        bottom: 40px;
+        left: 50%;
+        transform: translateX(-50%);
+        background-color: #ff4081;
+        color: white;
+        padding: 8px 16px;
+        border: none;
+        border-radius: 5px;
+        opacity: 0;
+        transition: opacity 0.3s ease;
+        z-index: 2;
+    }
+
+    .images div:hover .add-to-cart, .images1 div:hover .add-to-cart{
+        opacity: 1;
+    }
+
+    .images div p, .images div h5, .images1 div p, .images1 div h5{
+        position: relative;
+        top: 500px;
+    }
+    .custom-card {
+      text-align: center;
+      margin: 30px 0;
+    }
+    .custom-card a {
+      text-decoration: none;
+      background: #563602;
+      color: white;
+      padding: 10px 20px;
+      border-radius: 5px;
+      transition: background 0.3s;
+    }
+    .custom-card a:hover {
+      background: #ff4d4d;
+    }
+    /* add to cart end */
+    .footer-container {
+      display: grid;
+      grid-template-columns: auto auto auto auto auto;
+      background: rgb(55, 0, 42);
+      color: white;
+      font-size: 20px;
+      padding: 20px;
+      gap: 50px;
+    }
+    /* sidebar */
+    .hover-img {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: auto;
+      opacity: 0;
+      transition: opacity 0.3s ease-in-out;
+    }
+    .images div:hover .hover-img {
+      opacity: 1;
+    }
+
+    .add-to-cart {
+      margin-top: 10px;
+      background: #000;
+      color: #fff;
+      padding: 8px 12px;
+      border: none;
+      cursor: pointer;
+      transition: background 0.3s;
+    }
+    .add-to-cart:hover {
+      background: #ff4d4d;
+    }
+
+    .custom-card {
+      text-align: center;
+      margin: 30px 0;
+    }
+
+    .custom-card a {
+      text-decoration: none;
+      background: #760367;
+      color: white;
+      padding: 10px 20px;
+      border-radius: 5px;
+      transition: background 0.3s;
+    }
+
+    .custom-card a:hover {
+      background: #ff4d4d;
+    }
+
+    .heading1 {
+      padding: 20px;
+      text-align: center;
+      background: #f8f8f8;
+    }
+
+    .zoom {
+      width: 100%;
+      height: auto;
+      transition: transform 0.3s;
+    }
+
+    .zoom:hover {
+      transform: scale(1.05);
+    }
+
+   .cart-sidebar {
+  position: fixed;
+  top: 0;
+  left: -100%;
+  width: 30%;
+  max-width: 400px;
+  background: #fff;
+  border-right: 2px solid #ccc;
+  height: 100vh;
+  overflow-y: auto;
+  padding: 20px;
+  box-shadow: 2px 0 10px rgba(0,0,0,0.1);
+  z-index: 1000;
+  transition: left 0.3s ease;
+}
+
+.cart-sidebar.open {
+  left: 0;
+}
+    .cart-sidebar h2 {
+      font-size: 20px;
+      margin-bottom: 15px;
+    }
+
+    .cart-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 15px;
+  border-bottom: 1px solid #eee;
+  padding-bottom: 10px;
+}
+
+.cart-img {
+  width: 60px;
+  height: 60px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.cart-item-details {
+  flex-grow: 1;
+}
+    .cart-item p {
+      margin: 0;
+      font-size: 16px;
+    }
+
+    .remove-btn {
+      background: none;
+      border: none;
+      color: red;
+      font-size: 18px;
+      cursor: pointer;
+    }
+
+    .cart-count {
+      background: red;
+      color: white;
+      padding: 3px 7px;
+      border-radius: 50%;
+      font-size: 12px;
+      vertical-align: top;
+      margin-left: 5px;
+    }
+    
+    .close-cart-btn {
+  background: transparent;
+  border: none;
+  font-size: 24px;
+  cursor: pointer;
+  position: absolute;
+  top: 10px;
+  right: 10px;
+} */
+
+/* sidebar close */
+
+/* Footer */
+
+/* body {
+            margin: 0;
+            font-family: sans-serif;
+            background-color: #f4f4f4;  */
+        /* } */
+        .footer-container {
+            background-color: #ac0458; 
+            color: white;
+            padding: 20px;
+        }
+        .footer-columns {
+            display: flex;
+            justify-content: space-around;
+            flex-wrap: wrap; 
+        }
+        .footer-column {
+            margin-bottom: 20px;
+        }
+        .footer-column h3 {
+            margin-bottom: 10px;
+        }
+        .footer-column ul {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+        .footer-column li {
+            margin-bottom: 5px;
+        }
+        .newsletter {
+            display: flex;
+            align-items: center;
+        }
+        .newsletter input[type="email"] {
+            padding: 8px;
+            border: 1px solid #ccc;
+            border-radius: 5px 0 0 5px;
+        }
+        .newsletter button {
+            padding: 8px 15px;
+            background-color: transparent;
+            color: white;
+            border: 1px solid #ccc;
+            border-left: none;
+            border-radius: 0 5px 5px 0;
+            cursor: pointer;
+        }
+        .social-icons {
+            display: flex;
+        }
+        .social-icons a {
+            display: inline-block;
+            width: 30px;
+            height: 30px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            text-align: center;
+            line-height: 30px;
+            margin-right: 5px;
+            text-decoration: none;
+            color: white;
+            font-size: 18px;
+        }
+        .copyright {
+            text-align: center;
+            padding-top: 10px;
+        }
+
+        /* Responsive adjustments */
+        @media (max-width: 768px) {
+            .footer-columns {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+            .footer-column {
+                width: 100%;
+            }
+        }
+
+ 
+    </style>
+</head>
+<body>
+
+    
+<div class="navbar">
+  Use code <strong>'FAB10'</strong> & get FLAT 10% OFF* on min. purchase of ₹999/- 
+  <a href="#">Learn more</a>
+</div>
+
+
+<div class="min-navbar">
+ 
+  <div class="logo">
+    <img src="./banner/logo  house of canday.avif" alt="House of Candy">
+  </div>
+
+ 
+  <div class="content">
+    <nav>
+      <ul>
+        <li><a class="line1" href="./project.html">Home</a></li>
+
+        <li class="dropdown">
+          <a href="#" class="dropbtn">Buy Candy</a>
+          <div class="dropdown-content">
+            <a href="./buy candy.html">All Candy</a>
+            <a href="./new arrivals.html">New Arrivals</a>
+            <a href="./bestsellers.html">Bestsellers</a>
+            <a href="./crazy candies.html">Crazy Candy</a>
+            <a href="./lollipops.html">Lollipops</a>
+            <a href="./chocolates.html">Chocolates</a>
+            <a href="./combos.html">Combos</a>
+          </div>
+        </li>
+
+        <li><a class="line3" href="./giftboxes.html">Gift Boxes</a></li>
+        <li><a class="line4" href="./merchandise.html">Merchandise</a></li>
+        <li><a class="line5" href="./order in bulk.html">Order in Bulk 20% OFF</a></li>
+        <li><a class="line6" href="./gift voucher.html">Gift Voucher</a></li>
+
+        <li class="dropdown">
+          <a href="#" class="dropbtn">Events</a>
+          <div class="dropdown-content">
+            <a href="./events bp.html">Birthday Parties</a>
+            <a href="./events bs.html">Baby Showers</a>
+            <a href="./events ce.html">Corporate Events</a>
+          </div>
+        </li>
+
+        <li><a class="line8" href="./events bp/own a franchise.html">Own a Franchise</a></li>
+      </ul>
+    </nav>
+  </div>
+
+  <!-- Icons -->
+  <div class="icons">
+    <i class="fa-solid fa-magnifying-glass"></i>
+    <i class="fa-regular fa-user"></i>
+    <i class="fa-solid fa-cart-shopping"></i>
+  </div>
+</div>
+
+
+       <div class="slideshow">
+        <img src="/banner/new arrival banner1.webp" class="slide slide1" alt="Banner 1">
+        <img src="/banner/new arrival banner2.webp" class="slide slide2" alt="Banner 2">
+        <img src="/banner/new arrival banner3.webp" class="slide slide3" alt="Banner 3">
+        <img src="/banner/New_Arrival_Banner.webp" class="slide slide4" alt="Banner 4">
+      </div>
+    
+    <div class="heading">
+        <h1>Trending Now</h1>
+      
+    </div>
+    
+    <div class="tabs-nav">
+      <button >new arrivals</button>
+      <a href="./tn gift boxes.html">gift boxes</a>
+
+    </div>
+
+
+
+
+    <!-- add to cart start  -->
+
+   
+    <div class="images">
+
+      <div>
+        <img src="./TNnew arrivals/canday emporium1.webp" alt="Funny Faces Chewy Candy" class="main-img">
+        <img src="./TNnew arrivals/candy emporium2.webp" alt="Funny Faces Chewy Candy Hover" class="hover-img">
+        <button class="add-to-cart">Add to Cart</button>
+        <p>Funny Faces Chewy Candy</p>
+        <h5>Rs.200.00</h5>
+      </div>
+  
+      <div>
+        <img src="./gift boxes/asorted veg1.webp" alt="Double Dares Jelly Beans Cup" class="main-img">
+        <img src="./gift boxes/asorted veg2.webp" alt="Double Dares Jelly Beans Cup Hover" class="hover-img">
+        <button class="add-to-cart">Add to Cart</button>
+        <p>Double Dares Jelly Beans Cup</p>
+        <h5>Rs.200.00</h5>
+      </div>
+  
+      <div>
+        <img src="./gift boxes/assorted squeeze box non veg1.webp" alt="Candy Emporium Acrylic Bag-Non Veg" class="main-img">
+        <img src="./gift boxes/assorted squeeze box non veg1.webp" alt="Candy Emporium Acrylic Bag-Non Veg Hover" class="hover-img">
+        <button class="add-to-cart">Add to Cart</button>
+        <p>Candy Emporium Acrylic Bag-Non Veg</p>
+        <h5>Rs.1,199.00</h5>
+      </div>
+  
+      <div>
+        <img src="./gift boxes/assorted non veg1.webp" alt="OG Lollipop" class="main-img">
+        <img src="./gift boxes/assorted non veg2.webp" alt="OG Lollipop Hover" class="hover-img">
+        <button class="add-to-cart">Add to Cart</button>
+        <p>OG Lollipop</p>
+        <h5>Rs.1,199.00</h5>
+      </div>
+  
+      <div>
+        <img src="./gift boxes/assorted veg treat bucket1.jpg" alt="CCF Mini Gumball Machine Set of 12" class="main-img">
+        <img src="./gift boxes/assorted veg treat bucket2.webp" alt="CCF Mini Gumball Machine Set of 12 Hover" class="hover-img">
+        <button class="add-to-cart">Add to Cart</button>
+        <p>CCF Mini Gumball Machine Set of 12</p>
+        <h5>Rs.200.00</h5>
+      </div>
+  
+      <div>
+        <img src="./gift boxes/assorted squeeze box non veg1.webp" alt="CCF Mini Jelly Machine Set of 12" class="main-img">
+        <img src="./gift boxes/assorted squeeze box non veg1.webp" alt="CCF Mini Jelly Machine Set of 12 Hover" class="hover-img">
+        <button class="add-to-cart">Add to Cart</button>
+        <p>CCF Mini Jelly Machine Set of 12</p>
+        <h5>Rs.200.00</h5>
+      </div>
+  
+      <div>
+        <img src="./gift boxes/assorted veg1.webp" alt="CCF Gumball Machine" class="main-img">
+        <img src="./gift boxes/assorted veg1.webp" alt="CCF Gumball Machine Hover" class="hover-img">
+        <button class="add-to-cart">Add to Cart</button>
+        <p>CCF Gumball Machine</p>
+        <h5>Rs.1,199.00</h5>
+      </div>
+  
+      <div>
+        <img src="./gift boxes/cola bottle squeeze box1.webp" alt="Cola Bottle 150 gm" class="main-img">
+        <img src="./gift boxes/cola bottle squeeze box2.webp" alt="Cola Bottle 150 gm Hover" class="hover-img">
+        <button class="add-to-cart">Add to Cart</button>
+        <p>Cola Bottle 150 gm</p>
+        <h5>Rs.1,199.00</h5>
+      </div>
+    </div>
+  
+     
+</div>
+
+  
+   
+   
+      <div class="custom-card">
+        <a href="./show more1.html">show More</a>
+      </div>
+
+    
+    <div class="heading1">
+        <h1>Shop by Collection</h1>
+    </div>
+
+  
+
+   
+   <div class="images1">
+      <div>
+          <img class="zoom" src="/shop by collection/new arrivals1.webp" alt="New Arrivals zoom" class="main-img">
+      </div>
+  
+      <div>
+          <img class="zoom" src="/shop by collection/bestsellers2.webp" alt="Chocolates zoom" class="main-img">
+      </div>
+  
+      <div>
+          <img class="zoom" src="/shop by collection/marshmallow3.webp" alt="Marshmallow zoom" class="main-img">
+      </div>
+
+      <div>
+        <img class="zoom" src="/shop by collection/chocolates4.webp" alt="Marshmallow zoom" class="main-img">
+    </div>
+  </div>
+  
+    
+    <div class="heading1">
+      <h1>Forever Favourites</h1>
+    </div>
+
+   
+    <div class="images1">
+      <div>
+          <img src="/forever favourites/pink&white marshmallows1.webp" alt="Pink and white Marshmallows" class="main-img">
+          <img src="/forever favourites/pink&white marshmallows2.webp" alt="Pink and white Marshmallows Hover" class="hover-img">
+          <button class="add-to-cart">Add to Cart</button>
+          <p>Pink and white Marshmallows</p>
+          <h5>Rs.200.00</h5>
+      </div>
+  
+      <div>
+          <img src="/forever favourites/dark chocolate almods1.webp" alt="Dark Chocolate Almonds" class="main-img">
+          <img src="/forever favourites/dark chocolate almods2.webp" alt="Dark Chocolate Almonds Hover" class="hover-img">
+          <button class="add-to-cart">Add to Cart</button>
+          <p>Dark Chocolate Almonds</p>
+          <h5>Rs.200.00</h5>
+      </div>
+  
+      <div>
+          <img src="/forever favourites/fizzy cola bottle1.webp" alt="Fizzy cola Bottle" class="main-img">
+          <img src="/forever favourites/fizzy cola bottle2.webp" alt="Fizzy cola Bottle Hover" class="hover-img">
+          <button class="add-to-cart">Add to Cart</button>
+          <p>Fizzy cola Bottle</p>
+          <h5>Rs.1,199.00</h5>
+      </div>
+
+      <div>
+        <img src="/forever favourites/raspberry1.webp" alt="Raspberry" class="main-img">
+        <img src="/forever favourites/raspberry2.webp" alt="Raspberry Hover" class="hover-img">
+        <button class="add-to-cart">Add to Cart</button>
+        <p>Raspberry</p>
+        <h5>Rs.1,199.00</h5>
+    </div>
+    </div>
+    
+  
+    <div class="custom-card">
+      <a href="show more2.html">show More</a>
+    </div>
+
+      
+    <div class="heading1">
+      <h1>New Arrivals</h1>
+  </div>
+
+   
+  <div class="images">
+    <div>
+        <img src="/new arrivals1/gummy bears1.webp" alt="Gummy Bears" class="main-img">
+        <img src="/new arrivals1/gummy bears2.webp" alt="Gummy Bears Hover" class="hover-img">
+        <button class="add-to-cart">Add to Cart</button>
+        <p>Gummy Bears</p>
+        <h5>Rs.200.00</h5>
+    </div>
+
+    <div>
+        <img src="/new arrivals1/pink&white marshmallows1.webp" alt="Pink & white Marshmallows" class="main-img">
+        <img src="/new arrivals1/pink&white marshmallows2.webp" alt="Pink & white Marshmallows Hover" class="hover-img">
+        <button class="add-to-cart">Add to Cart</button>
+        <p>Pink & white Marshmallows</p>
+        <h5>Rs.200.00</h5>
+    </div>
+
+    <div>
+        <img src="/new arrivals1/dark chocolate almonds1.webp" alt="Dark Chocolate Almonds" class="main-img">
+        <img src="/new arrivals1/dark chocolate almonds2.webp" alt="Dark Chocolate Almondsr Hover" class="hover-img">
+        <button class="add-to-cart">Add to Cart</button>
+        <p>Dark Chocolate Almonds</p>
+        <h5>Rs.1,199.00</h5>
+    </div>
+
+    <div>
+      <img src="/new arrivals1/raspberry1.webp" alt="Raspberry" class="main-img">
+      <img src="/new arrivals1/raspberry2.webp" alt="Raspberry Hover" class="hover-img">
+      <button class="add-to-cart">Add to Cart</button>
+      <p>Raspberry</p>
+      <h5>Rs.1,199.00</h5>
+  </div>
+
+  <div>
+    <img src="/new arrivals1/cola bottles1.webp" alt="Cola Bottle" class="main-img">
+    <img src="/new arrivals1/cola bottles2.webp" alt="Cola Bottle Hover" class="hover-img">
+    <button class="add-to-cart">Add to Cart</button>
+    <p>Cola Bottle</p>
+    <h5>Rs.200.00</h5>
+</div>
+
+<div>
+    <img src="/new arrivals1/mini marshmallows jumbo1.webp" alt="Mini marshmallows jumbo" class="main-img">
+    <img src="/new arrivals1/mini marshmallows jumbo2.webp" alt="Mini marshmallows jumbo Hover" class="hover-img">
+    <button class="add-to-cart">Add to Cart</button>
+    <p>Mini marshmallows jumbo</p>
+    <h5>Rs.200.00</h5>
+</div>
+
+  <div>
+    <img src="/new arrivals1/fizzy chips1.webp" alt="Fizzy chips" class="main-img">
+    <img src="/new arrivals1/fizzy chips2.webp" alt="Fizzy chips Hover" class="hover-img">
+    <button class="add-to-cart">Add to Cart</button>
+    <p>Fizzy chips</p>
+    <h5>Rs.1,199.00</h5>
+</div>
+
+<div>
+  <img src="/new arrivals1/fizzy peaches1.webp" alt="Fizzy Peaches" class="main-img">
+  <img src="/new arrivals1/fizzy peaches2.webp" alt="Fizzy Peaches Hover" class="hover-img">
+  <button class="add-to-cart">Add to Cart</button>
+  <p>Fizzy Peaches</p>
+  <h5>Rs.1,199.00</h5>
+</div>
+</div>
+
+<div class="custom-card">
+  <a href="show more3.html">show More</a>
+</div>
+
+
+ <!-- Cart Sidebar  -->
+  <div id="cart" class="cart-sidebar">
+    <button id="close-cart" class="close-cart-btn">✖</button>
+    <h3>Cart (<span id="cart-count">0</span>)</h3>
+    <div id="cart-items"></div>
+  </div> 
+   
+
+      <!--  add to cart end  -->
+  
+
+
+
+   
+<div class="footer-container" id="pageFooter">
+  <div class="footer-columns">
+      <div class="footer-column">
+          <h3>MAIN MENU</h3>
+          <ul>
+              <li>Home</li>
+              <li>Buy Candy</li>
+              <li>Crazy Candies</li>
+              <li>Merchandise</li>
+              <li>Special Orders</li>
+              <li>Events</li>
+              <li>Own a Franchise</li>
+              <li>Store Locator</li>
+          </ul>
+      </div>
+      <div class="footer-column">
+          <h3>EVENTS</h3>
+          <ul>
+              <li>Birthday Parties</li>
+              <li>Baby Showers</li>
+              <li>Company Events</li>
+              <li>Custom Packaging</li>
+              <li>Wedding Gifts</li>
+              <li>Bulk Orders</li>
+          </ul>
+      </div>
+      <div class="footer-column">
+          <h3>CUSTOMER SERVICE</h3>
+          <ul>
+              <li>About Us</li>
+              <li>FAQ</li>
+              <li>Contact us</li>
+              <li>Return Policies</li>
+              <li>Privacy Policies</li>
+              <li>Blog</li>
+              <li>Store Locator</li>
+              <li>News</li>
+              <li>Terms & Conditions</li>
+              <li>Media Mentions</li>
+          </ul>
+      </div>
+      <div class="footer-column">
+          <h3>SIGNUP FOR OUR NEWSLETTER</h3>
+          <div class="newsletter">
+              <input type="email" placeholder="Your e-mail">
+              <button></button>
+          </div>
+      </div>
+      <div class="footer-column">
+          <h3>STAY CONNECTED</h3>
+          <div class="social-icons">
+               <a href="https://www.facebook.com/houseofcandyin"><i class="fa-brands fa-facebook-f"></i></a>
+                <a href="https://www.instagram.com/houseofcandyindia/"><i class="fa-brands fa-instagram"></i></a>
+                <a href="https://www.youtube.com/channel/UCZk0kjAE1C4V2ZuxtM8Lt0A"><i class="fa-brands fa-youtube"></i></a>
+          </div>
+      </div>
+  </div>
+  <div class="copyright">
+      © House Of Candy
+  </div>
+</div>
+
+    
+
+      
+<script>
+  
+
+ document.querySelectorAll('.dropdown-toggle').forEach(toggle => {
+      toggle.addEventListener('click', () => {
+      const content = toggle.nextElementSibling;
+      content.classList.toggle('show');
+    });
+  });
+
+
+
+
+  
+  const cart = document.getElementById('cart');
+  const cartItemsContainer = document.getElementById('cart-items');
+  const cartCount = document.getElementById('cart-count');
+  const closeCartBtn = document.getElementById('close-cart');
+
+  document.querySelectorAll('.add-to-cart').forEach(button => {
+    button.addEventListener('click', () => {
+      const productDiv = button.closest('div');
+      const productName = productDiv.querySelector('p').innerText;
+      const productPrice = productDiv.querySelector('h5').innerText;
+      const productImgSrc = productDiv.querySelector('.main-img').getAttribute('src');
+      const productImgAlt = productDiv.querySelector('.main-img').getAttribute('alt');
+
+      const cartItem = document.createElement('div');
+      cartItem.className = 'cart-item';
+
+      cartItem.innerHTML = `
+        <img src="${productImgSrc}" alt="${productImgAlt}" class="cart-img">
+        <div class="cart-item-details">
+          <p>${productName}</p>
+          <p>${productPrice}</p>
+        </div>
+        <button class="remove-btn">❌</button>
+      `;
+
+      cartItemsContainer.appendChild(cartItem);
+      updateCartCount();
+      cart.classList.add('open');
+
+      cartItem.querySelector('.remove-btn').addEventListener('click', () => {
+        cartItem.remove();
+        updateCartCount();
+      });
+    });
+  });
+
+  function updateCartCount() {
+    cartCount.innerText = cartItemsContainer.children.length;
+  }
+
+  closeCartBtn.addEventListener('click', () => {
+    cart.classList.remove('open');
+  });
+
+
+
+</script>
+
+
+    </body>
+    </html>
+    

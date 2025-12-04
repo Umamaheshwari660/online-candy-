@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>House of Candy</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+  <style>
+
+body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #fff;
+    }
+    nav ul {
+      list-style-type: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+    }
+    nav ul li {
+      position: relative;
+    }
+     nav ul li a {
+      display: block;
+      color: black;
+      padding: 14px 20px;
+      text-decoration: none;
+    }
+    nav ul li a:hover {
+      background-color: #555;
+    }
+   .dropdown-content {
+      display: none;
+      position: absolute;
+      background-color: #444;
+      min-width: 200px;
+      z-index: 1;
+      top: 100%;
+      left: 0;
+    }
+    .dropdown-content a {
+      padding: 12px 16px;
+      color: white;
+      text-decoration: none;
+      display: block;
+    }
+
+    .dropdown-content a:hover {
+      background-color: #666;
+    }
+
+    .dropdown:hover .dropdown-content {
+      display: block;
+    }
+
+    .min-navbar{
+        display: flex;
+        justify-content: space-between;
+        background-color: rgb(236 236 236);
+    }
+    .navbar {
+            background: greenyellow;
+            padding: 15px;
+            color: white;
+            font-size: 20px;
+            height: 30px;
+            text-align: center; 
+    }
+
+.min-navbar .logo a {
+    font-weight: bold;
+    text-decoration: none;
+    color: black;
+}
+
+.icons {
+    font-size: 1.3rem;
+    /* border: 1px solid #000; */
+    text-align: center;
+    padding: 5px 0;
+}
+
+    /* Optional: Make the nav bar wrap cleanly */
+    @media (max-width: 768px) {
+      nav ul {
+        flex-direction: column;
+      }
+    }
+   .heading h1 {
+      color: red;
+      text-align: center;
+    }
+
+    .content p {
+      text-align: center;
+      line-height: 1.5;
+    }
+
+    .images, .images1, .images2, .images3, .images4, .images5 {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 50px;
+      padding: 20px;
+      text-align: center;
+    }
+
+    .images img, .images1 img, .images2 img, .images3 img, .images4 img, .images5 img {
+      width: 200px;
+      height: 200px;
+      object-fit: cover;
+      margin: auto;
+    }
+
+    .images h5, .images1 h5, .images2 h5, .images3 h5, .images4 h5, .images5 h5 {
+      color: rgb(196, 39, 39);
+      margin: 5px 0;
+    }
+    
+    .footer-container {
+      display: grid;
+      grid-template-columns: auto auto auto auto auto;
+      background: rgb(64, 36, 17);
+      color: white;
+      font-size: 20px;
+      padding: 20px;
+      gap: 50px;
+    }
+
+    .footer-container p {
+      white-space: pre-line;
+      margin: 0;
+    }
+
+    h4, h6 {
+      margin: 10px 0;
+    }
+  </style>
+</head>
+<body>
+  
+  <div class="navbar">Use code 'FAB10' & get FLAT 10% OFF* on min. purchase of ₹999/- Learn more</div>
+   
+     <div class="min-navbar">
+        <div class="logo">
+            <img src="/banner/logo  house of canday.avif" alt="">
+        </div>
+    <div class="content">
+        <nav>
+          <ul>
+            <li><a href="#">Home</a></li>
+            <li class="dropdown">
+              <a href="#" class="dropbtn">Buy Candy</a>
+              <div class="dropdown-content">
+                <a href="chocolate-bars.html">Chocolate Bars</a>
+                <a href="All candy.html">All candy</a>
+                <a href="New Arrivals.html">New Arrivals</a>
+                <a href="Bestseller.html">Bestseller</a>
+                <a href="Crazy Candy.html">Crazy Candy</a>
+                <a href="Chocolates.html">Chocolates</a>
+                <a href="Chombos.html">Chombos</a>
+                
+
+              </div>
+            </li>
+            <li><a href="gift-boxes.html">Gift Boxes</a></li>
+            <li><a href="merchandise.html">Merchandise</a></li>
+            <li><a href="order-in-bulk-20-off.html">Order in Bulk 20% OFF</a></li>
+            <li><a href="gift-voucher.html">Gift Voucher</a></li>
+      
+            <li class="dropdown">
+              <a href="#" class="dropbtn">Events</a>
+              <div class="dropdown-content">
+                <a href="birthday-parties.html">birthday-parties</a>
+                <a href="baby-showers.html">baby-showers</a>
+                <a href="corporate-events.html">corporate-events</a>
+                </div>
+            </li>
+            <li><a href="own-a-franchise.html">Own a Franchise</a></li>
+            <li><a href="Store Locator.html">Store Locator</a></li>
+          </ul>
+        </nav>
+      </div>
+      <div class="icons">
+
+        <i class="fa-solid fa-magnifying-glass"></i>
+        <i class="fa-regular fa-user"></i>
+
+        </div>
+ </div>
+
+
+  <div class="heading">
+    <h1>Gift Boxes</h1>
+  </div>
+
+  <div class="content">
+    <p>
+      Looking for out-of-the-box gifts? Surprise and delight your loved ones with<br>
+      unique candy gift boxes from House of Candy. Explore our range of candies<br>
+      and chocolates from around the world.
+    </p>
+  </div>
+
+  <!-- Image Sections Start -->
+  <div class="images">
+    <div><img src="/merchandise/amazing apple1.webp" alt="Funny Faces Chewy Candy">
+        <p>Funny Faces Chewy Candy</p>
+        <h5>Rs.200.00</h5>
+    </div>
+
+    <div><img src="/merchandise/apple belts1.webp" alt="Double Dares Jelly Beans Cup">
+        <p>Double Dares Jelly Beans Cup</p>
+        <h5>Rs.200.00</h5>
+    </div>
+
+    <div><img src="/merchandise/apple belts jambo1.webp" alt="Candy Emporium Acrylic Bag-Non Veg">
+        <p>Candy Emporium Acrylic Bag-Non Veg</p>
+        <h5>Rs.1,199.00</h5>
+    </div>
+
+    <div><img src="/merchandise/apple sizzy twirl veg1.webp" alt="OG Lollipop">
+        <p>OG Lollipop (Pack of 3)</p>
+        <h5>Rs.300.00</h5>
+    </div>
+  </div>
+
+  <div class="images1">
+    <div><img src="/merchandise/assorted gummy bear1.webp" alt="Mini GumBall Machine">
+        <p>CCF Mini GumBall Machine - Set of 12</p>
+        <h5>Rs.2,400.00</h5>
+    </div>
+
+    <div><img src="/merchandise/assorted gummy bear candy1.webp" alt="Mini Jelly Beans Machine">
+        <p>CCF Mini Jelly Beans Machine - Set of 12</p>
+        <h5>Rs.2,400.00</h5>
+    </div>
+
+    <div><img src="/merchandise/assorted gummy bear treat1.jpg" alt="Mini Gumball Machine">
+        <p>CCF Mini Gumball Machine</p>
+        <h5>Rs.400.00</h5>
+    </div>
+
+    <div><img src="/merchandise/assorted gummy bear jambo1.webp" alt="Cola Bottle">
+        <p>Cola Bottle - 150 gm</p>
+        <h5>Rs.330.00</h5>
+    </div>
+  </div>
+
+  <div class="images2">
+    <div><img src="/merchandise/assorted candy box1.webp" alt="Funny Faces Chewy Candy">
+        <p>Funny Faces Chewy Candy</p>
+        <h5>Rs.200.00</h5>
+    </div>
+
+    <div><img src="/merchandise/treat bucket1.jpg" alt="Double Dares Jelly Beans Cup">
+        <p>Double Dares Jelly Beans Cup</p>
+        <h5>Rs.200.00</h5>
+    </div>
+    <div><img src="/merchandise/non veg1.webp" alt="Candy Emporium Bag">
+        <p>Candy Emporium Acrylic Bag-Non Veg</p>
+            <h5>Rs.1,199.00</h5>
+    </div>
+
+    <div><img src="/merchandise/box veg.webp" alt="OG Lollipop">
+        <p>OG Lollipop (Pack of 3)</p>
+        <h5>Rs.300.00</h5>
+    </div>
+  </div>
+
+  <div class="images3">
+    <div><img src="/gift boxes/mango ompound1.webp" alt="Mini GumBall Machine">
+        <p>CCF Mini GumBall Machine - Set of 12</p>
+        <h5>Rs.2,400.00</h5>
+    </div>
+
+    <div><img src="/gift boxes/jelly beans squeeze box1.webp" alt="Jelly Beans Machine">
+        <p>CCF Mini Jelly Beans Machine - Set of 12</p>
+        <h5>Rs.2,400.00</h5>
+    </div>
+
+    <div><img src="/gift boxes/cola bottle squeeze box1.webp" alt="Mini Gumball Machine">
+        <p>CCF Mini Gumball Machine</p>
+        <h5>Rs.400.00</h5>
+    </div>
+
+    <div><img src="/gift boxes/fruit caramel1.webp" alt="Cola Bottle">
+        <p>Cola Bottle - 150 gm</p>
+        <h5>Rs.330.00</h5>
+    </div>
+  </div>
+
+  <div class="images4">
+    <div><img src="/gift boxes/essence of love1.webp" alt="Funny Faces Chewy Candy">
+        <p>Funny Faces Chewy Candy</p>
+        <h5>Rs.200.00</h5>
+    </div>
+
+    <div><img src="/gift boxes/assorted non veg treat bucket1.jpg" alt="Jelly Beans Cup">
+        <p>Double Dares Jelly Beans Cup</p>
+        <h5>Rs.200.00</h5>
+    </div>
+
+    <div><img src="/gift boxes/assorted gummy1.jpg" alt="Candy Bag">
+        <p>Candy Emporium Acrylic Bag-Non Veg</p>
+        <h5>Rs.1,199.00</h5>
+    </div>
+
+    <div><img src="/gift boxes/assorted gummy1.jpg" alt="OG Lollipop">
+        <p>OG Lollipop (Pack of 3)</p>
+        <h5>Rs.300.00</h5>
+    </div>
+  </div>
+
+  <div class="images5">
+    <div><img src="/gift boxes/raspberry treat bucket1.jpg" alt="Mini GumBall Machine">
+        <p>CCF Mini GumBall Machine - Set of 12</p>
+        <h5>Rs.2,400.00</h5>
+    </div>
+
+    <div><img src="/gift boxes/mango white compound treat bucket1.jpg" alt="Jelly Beans Machine">
+        <p>CCF Mini Jelly Beans Machine - Set of 12</p>
+        <h5>Rs.2,400.00</h5>
+    </div>
+
+    <div><img src="/gift boxes/essence of love assorted veg hamper1.webp" alt="Mini Gumball Machine">
+        <p>CCF Mini Gumball Machine</p>
+        <h5>Rs.400.00</h5>
+    </div>
+
+    <div><img src="/gift boxes/bubble gum balls treat bucket1.jpg" alt="Cola Bottle">
+        <p>Cola Bottle - 150 gm</p>
+        <h5>Rs.330.00</h5>
+    </div>
+  </div>
+
+  <div class="footer-container">
+    <div>
+      <p><strong>Main Menu</strong><br>Home<br>Buy Candy<br>Crazy Candies<br>Merchandise<br>Special Orders<br>Events<br>Own a Franchise<br>Store Locator</p>
+    </div>
+    <div>
+      <p><strong>Events</strong><br>Birthday Parties<br>Baby Showers<br>Company Events<br>Custom Packaging<br>Wedding Gifts<br>Bulk Orders</p>
+    </div>
+    <div>
+      <p><strong>Customer Service</strong><br>About Us<br>FAQ<br>Contact Us<br>Return Policies<br>Privacy Policies<br>Blog<br>Store Locator<br>News<br>Terms & Conditions<br>Media Mentions</p>
+    </div>
+    <div><h4>SIGN UP FOR OUR NEWSLETTER</h4></div>
+    <div><h4>STAY CONNECTED</h4></div>
+    <div><h6>House Of Candy</h6></div>
+    <div><h4>Project Done By Um@ m@he$hw@ri</h4></div>
+  </div>
+</body>
+</html>

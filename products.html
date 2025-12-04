@@ -1,0 +1,1006 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <style>
+    
+     
+    /* navbar */
+    body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        background-color: #fff;
+      }
+      nav ul {
+        list-style-type: none;
+        padding: 0;
+        display: flex;
+        flex-wrap: wrap;
+       text-align: center;
+      }
+  
+      .content{
+        /* border: 1px solid #000; */
+        width: 70%;  
+      }
+      nav ul li {
+        position: relative;
+        /* border: 1px solid #000; */
+  
+      }
+       nav ul li a {
+        display: block;
+        color: black;
+        padding:  10px;
+        text-decoration: none;
+      }
+      nav ul li a:hover {
+        background-color: #555;
+      }
+     .dropdown-content {
+        display: none;
+        position: absolute;
+        background-color: #444;
+        min-width: 200px;
+        z-index: 1;
+        top: 100%;
+        left: 0;
+      }
+      .dropdown-content a {
+        padding: 12px 10px;
+        color: white;
+        text-decoration: none;
+        display: block;
+       
+      }
+  
+      .dropdown-content a:hover {
+        background-color: #666;
+      }
+  
+      .dropdown:hover .dropdown-content {
+        display: block;
+      }
+  
+      .min-navbar{
+          display: flex;
+          justify-content: space-between;
+          background-color: rgb(236 236 236);
+      }
+      .navbar {
+              background: greenyellow;
+              padding: 15px;
+              color: white;
+              font-size: 20px;
+              height: 30px;
+              text-align: center; 
+      }
+  
+  .min-navbar .logo a {
+      font-weight: bold;
+      text-decoration: none;
+      color: black;
+  }
+  
+  .icons {
+  font-size: 1.3rem;
+  /* border: 1px solid #000; */
+  text-align: center;
+  padding: 10px 0;
+  width: 10%;
+  display: flex; 
+  justify-content: space-around;
+}
+      /* Optional: Make the nav bar wrap cleanly */
+      @media (max-width: 768px) {
+        nav ul {
+          flex-direction: column;
+        }
+      }
+    
+      /* navbar close  */
+
+        .container {
+          /* border: 1px solid #000; */
+        }
+        
+        .images{
+           /* border: 1px solid #000; */
+          width: 70%;
+          /* padding: 20px; */
+          display: flex;
+          flex-wrap: wrap;
+          margin: 0 auto;
+          justify-content: space-between;
+        }
+
+
+        .img-div{
+            /* border: 1px solid #c23737; */
+            width: 22%;
+            /* justify-content: center; */
+            text-align: center;
+        }
+
+        .img-div img{
+            /* width: 30%; */
+            width: 250px;
+        }
+
+
+ /* Optional: Make the nav bar wrap cleanly */
+ @media (max-width: 768px) {
+      nav ul {
+        flex-direction: column;
+      }
+    }
+    .container h1{
+        color: rgb(198, 96, 96);
+        text-align: center;
+    }
+     .container p{
+      text-align: center;
+      color:black;
+    }         
+     .filter{
+        width: 20%;
+        height: max-content;
+        height: max-content;
+     }   
+    .maindiv{
+      /* border: 1px solid #6e3434; */
+      width: 100%;
+      display: flex;
+    }
+
+
+    /* sidebar */
+
+    
+    .filter-section {
+  width: 300px;
+  font-family: Arial, sans-serif;
+  /* border-right: 1px solid #ccc; */
+  padding: 10px;
+}
+
+.filter-title {
+  font-weight: bold;
+  font-size: 18px;
+  color: darkred;
+  margin-bottom: 10px;
+}
+
+.dropdown {
+  margin-bottom: 15px;
+}
+
+.dropdown-toggle {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  cursor: pointer;
+  font-weight: bold;
+  padding: 10px 0;
+  /* border-bottom: 1px solid #ccc; */
+}
+
+.dropdown1-content {
+  display: none;
+  padding-left: 10px;
+}
+
+.dropdown1-content.show {
+  display: block;
+}
+
+.checkbox {
+  margin: 5px 0;
+}
+
+.price-range {
+  padding-top: 10px;
+}
+
+
+
+
+  /* Add to card */
+
+.images {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+  padding: 20px;
+}
+
+.img-div {
+  position: relative;
+  width: 250px;
+  text-align: center;
+  overflow: hidden;
+  transition: transform 0.3s;
+}
+
+.img-div img {
+  width: 100%;
+  display: block;
+  transition: opacity 0.3s ease;
+}
+
+.img-div .hover-img {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  opacity: 0;
+  z-index: 1;
+  transition: opacity 0.3s ease;
+}
+
+.img-div:hover .hover-img {
+  opacity: 1;
+}
+
+.img-div .add-to-cart {
+  position: absolute;
+  bottom: 50px;
+  left: 50%;
+  transform: translateX(-50%);
+  padding: 10px 20px;
+  background-color: #ff4081;
+  color: white;
+  border: none;
+  border-radius: 20px;
+  cursor: pointer;
+  opacity: 0;
+  transition: opacity 0.3s ease, bottom 0.3s ease;
+  z-index: 2;
+}
+
+.img-div:hover .add-to-cart {
+  opacity: 1;
+  bottom: 80px;
+}
+
+.img-div p {
+  margin: 10px 0 5px;
+  font-weight: bold;
+  font-size: 16px;
+}
+
+.img-div h5 {
+  color: #333;
+  font-size: 15px;
+}
+
+
+
+
+/* slide bar */
+    
+     body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    .images, .images1 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 20px;
+      padding: 20px;
+    }
+
+    .images div, .images1 div {
+      position: relative;
+      text-align: center;
+    }
+
+    .main-img {
+      width: 100%;
+      height: auto;
+      transition: opacity 0.3s ease-in-out;
+    } 
+
+    .hover-img {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: auto;
+      opacity: 0;
+      transition: opacity 0.3s ease-in-out;
+    }
+
+    .images div:hover .hover-img {
+      opacity: 1;
+    }
+
+    .add-to-cart {
+      margin-top: 10px;
+      background: #000;
+      color: #fff;
+      padding: 8px 12px;
+      border: none;
+      cursor: pointer;
+      transition: background 0.3s;
+    }
+
+    .add-to-cart:hover {
+      background: #ff4d4d;
+    }
+
+    .custom-card {
+      text-align: center;
+      margin: 30px 0;
+    }
+
+    .custom-card a {
+      text-decoration: none;
+      background: #000;
+      color: white;
+      padding: 10px 20px;
+      border-radius: 5px;
+      transition: background 0.3s;
+    }
+
+    .custom-card a:hover {
+      background: #ff4d4d;
+    }
+
+    .heading1 {
+      padding: 20px;
+      text-align: center;
+      background: #f8f8f8;
+    }
+
+    .zoom {
+      width: 100%;
+      height: auto;
+      transition: transform 0.3s;
+    }
+
+    .zoom:hover {
+      transform: scale(1.05);
+    }
+
+   .cart-sidebar {
+  position: fixed;
+  top: 0;
+  left: -100%;
+  width: 30%;
+  max-width: 400px;
+  background: #fff;
+  border-right: 2px solid #ccc;
+  height: 100vh;
+  overflow-y: auto;
+  padding: 20px;
+  box-shadow: 2px 0 10px rgba(0,0,0,0.1);
+  z-index: 1000;
+  transition: left 0.3s ease;
+}
+
+.cart-sidebar.open {
+  left: 0;
+}
+
+
+    .cart-sidebar h2 {
+      font-size: 20px;
+      margin-bottom: 15px;
+    }
+
+    .cart-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 15px;
+  border-bottom: 1px solid #eee;
+  padding-bottom: 10px;
+}
+
+.cart-img {
+  width: 60px;
+  height: 60px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.cart-item-details {
+  flex-grow: 1;
+}
+
+
+    .cart-item p {
+      margin: 0;
+      font-size: 16px;
+    }
+
+    .remove-btn {
+      background: none;
+      border: none;
+      color: red;
+      font-size: 18px;
+      cursor: pointer;
+    }
+
+    .cart-count {
+      background: red;
+      color: white;
+      padding: 3px 7px;
+      border-radius: 50%;
+      font-size: 12px;
+      vertical-align: top;
+      margin-left: 5px;
+    }
+    
+    .close-cart-btn {
+  background: transparent;
+  border: none;
+  font-size: 24px;
+  cursor: pointer;
+  position: absolute;
+  top: 10px;
+  right: 10px;
+}
+
+
+
+
+
+
+
+
+   /* footer section */
+
+   .footer-container {
+            background-color: #800040; 
+            color: white;
+            padding: 20px;
+        }
+        .footer-columns {
+            display: flex;
+            justify-content: space-around;
+            flex-wrap: wrap; 
+        }
+        .footer-column {
+            margin-bottom: 20px;
+        }
+        .footer-column h3 {
+            margin-bottom: 10px;
+        }
+        .footer-column ul {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+        .footer-column li {
+            margin-bottom: 5px;
+        }
+        .newsletter {
+            display: flex;
+            align-items: center;
+        }
+        .newsletter input[type="email"] {
+            padding: 8px;
+            border: 1px solid #ccc;
+            border-radius: 5px 0 0 5px;
+        }
+        .newsletter button {
+            padding: 8px 15px;
+            background-color: transparent;
+            color: white;
+            border: 1px solid #ccc;
+            border-left: none;
+            border-radius: 0 5px 5px 0;
+            cursor: pointer;
+        }
+        .social-icons {
+            display: flex;
+        }
+        .social-icons a {
+            display: inline-block;
+            width: 30px;
+            height: 30px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            text-align: center;
+            line-height: 30px;
+            margin-right: 5px;
+            text-decoration: none;
+            color: white;
+            font-size: 18px;
+        }
+        .copyright {
+            text-align: center;
+            padding-top: 10px;
+        }
+
+        /* Responsive adjustments */
+        @media (max-width: 768px) {
+            .footer-columns {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+            .footer-column {
+                width: 100%;
+            }
+        }
+
+  
+</style>
+</head>
+<body>
+    
+    
+    <div class="navbar">Use code 'FAB10' & get FLAT 10% OFF* on min. purchase of ₹999/- Learn more</div>
+   
+    <div class="min-navbar">
+       <div class="logo">
+           <img src="/banner/logo  house of canday.avif" alt="House Of Candy">
+       </div>
+   <div class="content">
+       <nav>
+         <ul>
+           <li><a class="line1" href="./project.html">Home</a></li>
+           <li class="dropdown">
+             <a class="line2" href="#" class="dropbtn">Buy Candy</a>
+             <div class="dropdown-content">
+               <a href="./buy candy.html">All candy</a>
+               <a href="./new arrivals.html">New Arrivals</a>
+               <a href="./bestsellers.html">Bestseller</a>
+               <a href="./crazy candies.html">Crazy Candy</a>
+               <a href="./lollipops.html">Lollipops</a>
+               <a href="./chocolates.html">Chocolates</a>
+               <a href="./combos.html">Chombos</a>
+               
+
+             </div>
+           </li>
+           <li><a class="line3" href="./giftboxes.html">Gift Boxes</a></li>
+           <li><a class="line4" href="./merchandise.html">Merchandise</a></li>
+           <li><a class="line5" href="./order in bulk.html">Order in Bulk 20% OFF</a></li>
+           <li><a class="line6" href="./gift voucher.html">Gift Voucher</a></li>
+     
+           <li class="dropdown">
+             <a class="line7" href="#" class="dropbtn">Events</a>
+             <div class="dropdown-content">
+               <a href="./events bp.html">birthday-parties</a>
+               <a href="./events bs.html">baby-showers</a>
+               <a href="./events ce.html">corporate-events</a>
+               </div>
+           </li>
+           <li><a class="line8" href="events bp/own a franechise.html">Own a Franchise</a></li>
+         </ul>
+       </nav>
+     </div>
+     <div class="icons">
+
+       <i class="fa-solid fa-magnifying-glass"></i>
+       <i class="fa-regular fa-user"></i>
+        <i class="fa-solid fa-cart-shopping"></i>
+
+       </div>
+</div>
+
+
+
+
+<div class="container">
+    <h1>Products</h1>
+</div>
+
+
+
+<div class="maindiv">
+
+
+<div class="filter">
+
+
+
+    
+<div class="filter-section">
+    <div class="filter-title">Filters</div>
+  
+    <div class="sidebar-dropdown">
+      <div class="dropdown-toggle" onclick="toggleDropdown('typeDropdown')">
+        Type <span>&#9660;</span>
+      </div>
+      <div class="dropdown1-content" id="typeDropdown">
+        <div class="checkbox"><input type="checkbox"> *  Gums and jellies(1)</div>
+        <div class="checkbox"><input type="checkbox"> *  Non Veg(44)</div>
+        <div class="checkbox"><input type="checkbox"> *  Non-Veg(1)</div>
+        <div class="checkbox"><input type="checkbox"> *  Non-Veg(2)</div>
+        <div class="checkbox"><input type="checkbox"> *  Veg(62)</div>
+      </div>
+    </div>
+  
+    <div class="sidebar-dropdown">
+      <div class="dropdown-toggle" onclick="toggleDropdown('categoryDropdown')">
+        Category <span>&#9660;</span>
+      </div>
+      <div class="dropdown1-content" id="categoryDropdown">
+        <div class="checkbox"><input type="checkbox"> * Chocolate (1)</div>
+        <div class="checkbox"><input type="checkbox"> * Chocolates(5)</div>
+        <div class="checkbox"><input type="checkbox"> * Combo (1)</div>
+        <div class="checkbox"><input type="checkbox"> * Crazy Candies (1)</div>
+        <div class="checkbox"><input type="checkbox"> * Fizzy(42)</div>
+        <div class="checkbox"><input type="checkbox"> * Gift Box (2)</div>
+        <div class="checkbox"><input type="checkbox"> * Gift Boxs (9)</div>
+        <div class="checkbox"><input type="checkbox"> * Gums and jellies  (25)</div>
+        <div class="checkbox"><input type="checkbox"> * Hard Boil (9)</div>
+        <div class="checkbox"><input type="checkbox"> * Lollipop (10)</div>
+        <div class="checkbox"><input type="checkbox"> * Marshmallow (4)</div>
+        <div class="checkbox"><input type="checkbox"> * Veg (1)</div>
+      </div>
+    </div>
+  
+    <div class="sidebar-dropdown">
+      <div class="dropdown-toggle" onclick="toggleDropdown('availabilityDropdown')">
+        Availability <span>&#9660;</span>
+      </div>
+      <div class="dropdown1-content" id="availabilityDropdown">
+        <div class="checkbox"><input type="checkbox"> * In stock (128)</div>
+        <div class="checkbox"><input type="checkbox"> * Out of stock (32)</div>
+      </div>
+    </div>
+  
+    <div class="sidebar-dropdown">
+      <div class="dropdown-toggle" onclick="toggleDropdown('priceDropdown')">
+        Price <span>&#9660;</span>
+      </div>
+      <div class="dropdown1-content" id="priceDropdown">
+        <div class="price-range">
+          ₹ <input type="number" min="0" max="1399" value="0"> to ₹ <input type="number" min="0" max="10000" value="10000">
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="images">
+
+    <div>
+        <img src="./products/ammazing apple lollipop1.webp" alt="Amazing Apple Lollipop 55gms" class="main-img">
+        <img src="./products/ammazing apple lollipop2.webp" alt="Amazing Apple Lollipop 55gms" class="hover-img">
+          <button class="add-to-cart">Add to Cart</button>
+        <p>Amazing Apple Lollipop 55gms</p>
+        <h5>Rs.150.00</h5>
+    </div>
+    <div>
+        <img src="./products/apple belts1.webp" alt="AppleBelts" class="main-img">
+        <img src="./products/apple belts2.webp" alt="AppleBelts" class="hover-img">
+          <button class="add-to-cart">Add to Cart</button>
+        <p>AppleBelts</p>
+        <h5>Rs.220.00</h5>
+    </div>
+    <div>
+        <img src="./products/apple belts jumbo packet1.webp" alt="Apple Belts Jumbo Pack- 1kg" class="main-img">
+        <img src="./products/apple belts jumbo packet2.webp" alt="Apple Belts Jumbo Pack- 1kg" class="hover-img">
+          <button class="add-to-cart">Add to Cart</button>
+        <p>Apple Belts Jumbo Pack- 1kg</p>
+        <h5>Rs.1.760.00</h5>
+    </div>
+    <div>
+        <img src="./products/apple sizzy twiri-veg1.webp" alt="Apple Sizzy Twirl - Veg" class="main-img">
+        <img src="./products/apple sizzy twiri-veg2.webp" alt="Apple Sizzy Twirl - Veg" class="hover-img">
+          <button class="add-to-cart">Add to Cart</button>
+        <p>Apple Sizzy Twirl - Veg</p>
+        <h5>Rs.440.00</h5>
+    </div>
+
+
+    <div>
+        <img src="./products/assorted gummy bear1.webp" alt="Assorted Gummy Bear" class="main-img">
+        <img src="./products/assorted gummy bear2.webp" alt="Assorted Gummy Bear"  class="hover-img">
+          <button class="add-to-cart">Add to Cart</button>
+        <p>Assorted Gummy Bear</p>
+        <h5>Rs.220.00</h5>
+    </div>
+
+    <div>
+        <img src="./products/assorted gummy bear candy pocket1.webp" alt="Assorted Gummy bear Candy Pocket(pocket2)" class="main-img">
+        <img src="./products/assorted gummy bear candy pocket1.webp" alt="Assorted Gummy bear Candy Pocket(pocket2)" class="hover-img">
+          <button class="add-to-cart">Add to Cart</button>
+        <p>Assorted Gummy bear Candy Pocket(pocket2)</p>
+        <h5>Rs.440.00</h5>
+    </div>
+
+    <div>
+        <img src="products/assorted gummy bear treat bucket1.jpg" alt="Assorted Gummy Bear Treat Bucket" class="main-img">
+        <img src="products/assorted gummy bear treat bucket2.webp" alt="Assorted Gummy Bear Treat Bucket" class="hover-img">
+          <button class="add-to-cart">Add to Cart</button>
+        <p>Assorted Gummy Bear Treat Bucket</p>
+        <h5>Rs.649.00</h5>
+    </div>
+
+    <div>
+        <img src="./products/assorted gummy bear jumbo pock1.webp" alt="Assorted Gummy Bears Jumbo Pack - 1kg" class="main-img">
+        <img src="./products/assorted gummy bear jumbo pock2.webp" alt="Assorted Gummy Bears Jumbo Pack - 1kg" class="hover-img">
+          <button class="add-to-cart">Add to Cart</button>
+        <p>Assorted Gummy Bears Jumbo Pack - 1kg</p>
+        <h5>Rs.1,760.00</h5>
+    </div>
+
+    <div>
+        <img src="products/assorted non veg candy box1.webp" alt="Assorted Non Veg Candy Box - 400gms" class="main-img">
+        <img src="products/assorted non veg candy box2.webp" alt="Assorted Non Veg Candy Box - 400gms" class="hover-img">
+          <button class="add-to-cart">Add to Cart</button>
+        <p>Assorted Non Veg Candy Box - 400gms</p>
+        <h5>Rs.950.00</h5>
+    </div>
+
+    <div>
+        <img src="products/assorted non veg treat bucket1.jpg" alt="Assorted Non-Veg Treat Bucket" class="main-img">
+        <img src="./products/assorted non veg treat bucket2.webp" alt="Assorted Non-Veg Treat Bucket" class="hover-img">
+          <button class="add-to-cart">Add to Cart</button>
+        <p>Assorted Non-Veg Treat Bucket</p>
+        <h5>Rs.649.00</h5>
+    </div>
+
+    <div>
+      <img src="products/assorted squeeze box non veg1.avif" alt="Assorted Squeeze Box Non Veg" class="main-img">
+      <img src="products/assorted squeeze box non veg1.avif" alt="Assorted Squeeze Box Non Veg" class="hover-img">
+        <button class="add-to-cart">Add to Cart</button>
+      <p>Assorted Squeeze Box Non Veg</p>
+      <h5>Rs.420.00</h5>
+  </div>
+
+  <div>
+      <img src="./products/assorted squezze box veg1.webp" alt="Assorted Squeeze Box Veg" class="main-img">
+      <img src="./products/assorted squezze box veg1.webp" alt="Assorted Squeeze Box Veg" class="hover-img">
+        <button class="add-to-cart">Add to Cart</button>
+      <p>Assorted Squeeze Box Veg</p>
+      <h5>Rs.420.00</h5>
+  </div>
+
+
+
+  <div>
+    <img src="products/assorted veg candy box1.webp" alt="Assorted Veg Candy BOx- 400gms" class="main-img">
+    <img src="products/assorted veg candy box2.webp" alt="Assorted Veg Candy BOx- 400gms" class="hover-img">
+      <button class="add-to-cart">Add to Cart</button>
+    <p>Assorted Veg Candy BOx- 400gms</p>
+    <h5>Rs.950.00</h5>
+</div>
+
+<div>
+    <img src="products/assorted veg treat bucket1.jpg" alt="Assorted Veg Treat Bucket" class="main-img">
+    <img src="products/assorted non veg treat bucket2.webp.jpg" alt="Assorted Veg Treat Bucket" class="hover-img">
+      <button class="add-to-cart">Add to Cart</button>
+    <p>Assorted Veg Treat Bucket</p>
+    <h5>Rs.649.00</h5>
+</div>
+
+<div>
+  <img src="products/blushing banana lollipop1.webp" alt="Blushing Banana Lollipop 55gm" class="main-img">
+  <img src="products/blushing banana lollipop2.webp" alt="Blushing Banana Lollipop 55gm" class="hover-img">
+    <button class="add-to-cart">Add to Cart</button>
+  <p>Blushing Banana Lollipop 55gm</p>
+  <h5>Rs.150.00</h5>
+</div>
+
+<div>
+  <img src="products/bubblegum balls1.webp" alt="Bubblegum Balls" class="main-img">
+  <img src="products/bubblegum balls2.webp" alt="Bubblegum Balls" class="hover-img">
+    <button class="add-to-cart">Add to Cart</button>
+  <p>Bubblegum Balls</p>
+  <h5>Rs.220.00</h5>
+</div>
+
+
+
+<div>
+  <img src="./products/bubblegum balls candy pocket1.webp" alt="Bubblegum Balls Candy Pocket(pack of 2)" class="main-img">
+  <img src="./products/bubblegum balls candy pocket1.webp" alt="Bubblegum Balls Candy Pocket(pack of 2)" class="hover-img">
+    <button class="add-to-cart">Add to Cart</button>
+  <p>Bubblegum Balls Candy Pocket(pack of 2)</p>
+  <h5>Rs.440.00</h5>
+</div>
+
+<div>
+  <img src="./products/bubblegum balls jumbo pocket1.webp" alt="Bubblegum Balls Jumbo Pack - 1 kg" class="main-img">
+  <img src="./products/bubblegum balls jumbo pocket2.webp" alt="Bubblegum Balls Jumbo Pack - 1 kg" class="hover-img">
+    <button class="add-to-cart">Add to Cart</button>
+  <p>Bubblegum Balls Jumbo Pack - 1 kg</p>
+  <h5>Rs.1,760.00</h5>
+</div>
+
+<div>
+<img src="./products/bubblegum balls treat bucket1.jpg" alt="Bubblegum Balls Treat Bucket" class="main-img">
+<img src="./products/bubblegum balls treat bucket2.webp" alt="Bubblegum Balls Treat Bucket" class="hover-img">
+  <button class="add-to-cart">Add to Cart</button>
+<p>Bubblegum Balls Treat Bucket</p>
+<h5>Rs.649.00</h5>
+</div>
+
+<div>
+<img src="./products/candid cola lollipop1.webp" alt="Candy Cola Lollipop 55gm" class="main-img">
+<img src="./products/candid cola lollipop2.webp" alt="Candy Cola Lollipop 55gm" class="hover-img">
+  <button class="add-to-cart">Add to Cart</button>
+<p>Candy Cola Lollipop 55gm</p>
+<h5>Rs.150.00</h5>
+</div>
+
+
+
+<div>
+  <img src="./products/candy1.webp" alt="Candy Emporium Acrylic Bag-Non Veg" class="main-img">
+  <img src="./products/candy2.webp" alt="Candy Emporium Acrylic Bag-Non Veg" class="hover-img">
+    <button class="add-to-cart">Add to Cart</button>
+  <p>Candy Emporium Acrylic Bag-Non Veg</p>
+  <h5>Rs.1,199.00</h5>
+</div>
+
+<div>
+  <img src="./products/candy neckle.webp" alt="Candy Necklace" class="main-img">
+  <img src="./products/candy neckle.webp" alt="Candy Necklace" class="hover-img">
+    <button class="add-to-cart">Add to Cart</button>
+  <p>Candy Necklace</p>
+  <h5>Rs.440.00</h5>
+</div>
+
+<div>
+<img src="./products/candy neckle1.webp" alt="Candy Necklace" class="main-img">
+<img src="products/candy neckle1.webp" alt="Candy Necklace" class="hover-img">
+  <button class="add-to-cart">Add to Cart</button>
+<p>Candy Necklace</p>
+<h5>Rs.1,7600.00</h5>
+</div>
+
+<div>
+<img src="./products/candy watches1.webp" alt="Candy Watches 200" class="main-img">
+<img src="./products/candy watches2.webp" alt="Candy Watches 200" class="hover-img">
+  <button class="add-to-cart">Add to Cart</button>
+<p>Candy Watches 200</p>
+<h5>Rs.220.00</h5>
+</div>
+
+</div>
+</div>
+
+
+
+ <!-- Cart Sidebar -->
+  <div id="cart" class="cart-sidebar">
+    <button id="close-cart" class="close-cart-btn">✖</button>
+    <h3>Cart (<span id="cart-count">0</span>)</h3>
+    <div id="cart-items"></div>
+  </div>
+
+
+
+
+
+
+<div class="footer-container" id="pageFooter">
+  <div class="footer-columns">
+      <div class="footer-column">
+          <h3>MAIN MENU</h3>
+          <ul>
+              <li>Home</li>
+              <li>Buy Candy</li>
+              <li>Crazy Candies</li>
+              <li>Merchandise</li>
+              <li>Special Orders</li>
+              <li>Events</li>
+              <li>Own a Franchise</li>
+              <li>Store Locator</li>
+          </ul>
+      </div>
+      <div class="footer-column">
+          <h3>EVENTS</h3>
+          <ul>
+              <li>Birthday Parties</li>
+              <li>Baby Showers</li>
+              <li>Company Events</li>
+              <li>Custom Packaging</li>
+              <li>Wedding Gifts</li>
+              <li>Bulk Orders</li>
+          </ul>
+      </div>
+      <div class="footer-column">
+          <h3>CUSTOMER SERVICE</h3>
+          <ul>
+              <li>About Us</li>
+              <li>FAQ</li>
+              <li>Contact us</li>
+              <li>Return Policies</li>
+              <li>Privacy Policies</li>
+              <li>Blog</li>
+              <li>Store Locator</li>
+              <li>News</li>
+              <li>Terms & Conditions</li>
+              <li>Media Mentions</li>
+          </ul>
+      </div>
+      <div class="footer-column">
+          <h3>SIGNUP FOR OUR NEWSLETTER</h3>
+          <div class="newsletter">
+              <input type="email" placeholder="Your e-mail">
+              <button>></button>
+          </div>
+      </div>
+      <div class="footer-column">
+          <h3>STAY CONNECTED</h3>
+          <div class="social-icons">
+               <a href="https://www.facebook.com/houseofcandyin"><i class="fa-brands fa-facebook-f"></i></a>
+                <a href="https://www.instagram.com/houseofcandyindia/"><i class="fa-brands fa-instagram"></i></a>
+                <a href="https://www.youtube.com/channel/UCZk0kjAE1C4V2ZuxtM8Lt0A"><i class="fa-brands fa-youtube"></i></a>
+          </div>
+      </div>
+  </div>
+  <div class="copyright">
+      © House Of Candy
+  </div>
+</div>
+
+
+
+<script>
+  document.querySelectorAll('.dropdown-toggle').forEach(toggle => {
+      toggle.addEventListener('click', () => {
+      const content = toggle.nextElementSibling;
+      content.classList.toggle('show');
+    });
+  });
+
+
+
+
+  
+  const cart = document.getElementById('cart');
+  const cartItemsContainer = document.getElementById('cart-items');
+  const cartCount = document.getElementById('cart-count');
+  const closeCartBtn = document.getElementById('close-cart');
+
+  document.querySelectorAll('.add-to-cart').forEach(button => {
+    button.addEventListener('click', () => {
+      const productDiv = button.closest('div');
+      const productName = productDiv.querySelector('p').innerText;
+      const productPrice = productDiv.querySelector('h5').innerText;
+      const productImgSrc = productDiv.querySelector('.main-img').getAttribute('src');
+      const productImgAlt = productDiv.querySelector('.main-img').getAttribute('alt');
+
+      const cartItem = document.createElement('div');
+      cartItem.className = 'cart-item';
+
+      cartItem.innerHTML = `
+        <img src="${productImgSrc}" alt="${productImgAlt}" class="cart-img">
+        <div class="cart-item-details">
+          <p>${productName}</p>
+          <p>${productPrice}</p>
+        </div>
+        <button class="remove-btn">❌</button>
+      `;
+
+      cartItemsContainer.appendChild(cartItem);
+      updateCartCount();
+      cart.classList.add('open');
+
+      cartItem.querySelector('.remove-btn').addEventListener('click', () => {
+        cartItem.remove();
+        updateCartCount();
+      });
+    });
+  });
+
+  function updateCartCount() {
+    cartCount.innerText = cartItemsContainer.children.length;
+  }
+
+  closeCartBtn.addEventListener('click', () => {
+    cart.classList.remove('open');
+  });
+
+
+
+  </script>
+</body>
+</html>

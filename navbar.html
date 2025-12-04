@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+<style>
+    /* Top offer bar */
+.navbar {
+  background-color: #1bf52d;
+  color: white;
+  text-align: center;
+  padding: 10px;
+  font-family: 'Segoe UI', sans-serif;
+  font-size: 14px;
+}
+
+.navbar a {
+  color: #fff;
+  text-decoration: underline;
+}
+
+/* Main navbar */
+.min-navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: #fff;
+  padding: 10px 20px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+/* Logo */
+.logo img {
+  height: 60px;
+}
+
+/* Navigation */
+nav ul {
+  display: flex;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+nav ul li {
+  position: relative;
+  margin: 0 15px;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: #333;
+  padding: 8px 12px;
+  font-weight: 500;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+nav ul li a:hover {
+  color: #ff3399;
+}
+
+/* Dropdown menu */
+.dropdown-content {
+  display: none;
+  position: absolute;
+  background-color: rgb(147, 144, 144)aaa;
+  box-shadow: 0px 4px 6px rgba(0,0,0,0.1);
+  min-width: 160px;
+  z-index: 999;
+}
+
+.dropdown-content a {
+  display: block;
+  padding: 10px;
+  text-decoration: none;
+  color: #333;
+  font-size: 14px;
+}
+
+.dropdown-content a:hover {
+  background-color: #f0f0f0;
+  color: #ff3399;
+}
+
+.dropdown:hover .dropdown-content {
+  display: block;
+}
+
+/* Icons */
+.icons {
+  display: flex;
+  gap: 20px;
+  font-size: 18px;
+  color: #333;
+  cursor: pointer;
+}
+
+.icons i:hover {
+  color: #ff3399;
+}
+
+</style>
+
+
+</head>
+<body>
+    
+<!-- Top Announcement Bar -->
+<div class="navbar">
+  Use code <strong>'FAB10'</strong> & get FLAT 10% OFF* on min. purchase of ₹999/- 
+  <a href="#">Learn more</a>
+</div>
+
+<!-- Main Navigation Bar -->
+<div class="min-navbar">
+  <!-- Logo -->
+  <div class="logo">
+    <img src="/banner/logo house of canday.avif" alt="House of Candy">
+  </div>
+
+  <!-- Navigation Links -->
+  <div class="content">
+    <nav>
+      <ul>
+        <li><a class="line1" href="./project.html">Home</a></li>
+
+        <li class="dropdown">
+          <a href="#" class="dropbtn">Buy Candy</a>
+          <div class="dropdown-content">
+            <a href="./buy candy.html">All Candy</a>
+            <a href="./new arrivals.html">New Arrivals</a>
+            <a href="./bestsellers.html">Bestsellers</a>
+            <a href="./crazy candies.html">Crazy Candy</a>
+            <a href="./lollipops.html">Lollipops</a>
+            <a href="./chocolates.html">Chocolates</a>
+            <a href="./combos.html">Combos</a>
+          </div>
+        </li>
+
+        <li><a class="line3" href="./giftboxes.html">Gift Boxes</a></li>
+        <li><a class="line4" href="./merchandise.html">Merchandise</a></li>
+        <li><a class="line5" href="./order in bulk.html">Order in Bulk 20% OFF</a></li>
+        <li><a class="line6" href="./gift voucher.html">Gift Voucher</a></li>
+
+        <li class="dropdown">
+          <a href="#" class="dropbtn">Events</a>
+          <div class="dropdown-content">
+            <a href="./events bp.html">Birthday Parties</a>
+            <a href="./events bs.html">Baby Showers</a>
+            <a href="./events ce.html">Corporate Events</a>
+          </div>
+        </li>
+
+        <li><a class="line8" href="./events bp/own a franchise.html">Own a Franchise</a></li>
+      </ul>
+    </nav>
+  </div>
+
+  <!-- Icons -->
+  <div class="icons">
+    <i class="fa-solid fa-magnifying-glass"></i>
+    <i class="fa-regular fa-user"></i>
+    <i class="fa-solid fa-cart-shopping"></i>
+  </div>
+</div>
+
+
+
+</body>
+</html>

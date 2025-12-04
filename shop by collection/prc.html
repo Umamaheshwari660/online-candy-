@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Slideshow Banner</title>
+  <style>
+    .slideshow {
+      position: relative;
+      width: 100%;
+      max-width: 100%;
+      height: 500px; /* You can change this based on your design */
+      overflow: hidden;
+    }
+
+    .slide {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      opacity: 0;
+      animation: fade 8s infinite;
+      z-index: 0;
+    }
+
+    .slide1 { animation-delay: 0s; }
+    .slide2 { animation-delay: 4s; }
+    .slide3 { animation-delay: 6s; }
+    .slide4 { animation-delay: 8s; }
+
+    @keyframes fade {
+      0% { opacity: 0; }
+      5% { opacity: 1; }
+      25% { opacity: 1; }
+      30% { opacity: 0; }
+      100% { opacity: 0; }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="slideshow">
+    <img src="/banner/new arrival banner1.webp" class="slide slide1" alt="Banner 1">
+    <img src="/banner/new arrival banner2.webp" class="slide slide2" alt="Banner 2">
+    <img src="/banner/new arrival banner3.webp" class="slide slide3" alt="Banner 3">
+    <img src="/banner/New_Arrival_Banner.webp" class="slide slide4" alt="Banner 4">
+  </div>
+
+</body>
+</html>

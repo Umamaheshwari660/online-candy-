@@ -1,0 +1,499 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+
+      
+        body {
+              margin: 0;
+              font-family: Arial, sans-serif;
+              background-color: #fff;
+            }
+            nav ul {
+              list-style-type: none;
+              margin: 0;
+              padding: 0;
+              display: flex;
+              flex-wrap: wrap;
+              align-items: center;
+            }
+            nav ul li {
+              position: relative;
+            }
+             nav ul li a {
+              display: block;
+              color: black;
+              padding: 14px 20px;
+              text-decoration: none;
+            }
+            nav ul li a:hover {
+              background-color: #555;
+            }
+           .dropdown-content {
+              display: none;
+              position: absolute;
+              background-color: #444;
+              min-width: 200px;
+              z-index: 1;
+              top: 100%;
+              left: 0;
+            }
+            .dropdown-content a {
+              padding: 12px 16px;
+              color: white;
+              text-decoration: none;
+              display: block;
+            }
+        
+            .dropdown-content a:hover {
+              background-color: #666;
+            }
+        
+            .dropdown:hover .dropdown-content {
+              display: block;
+            }
+        
+            .min-navbar{
+                display: flex;
+                justify-content: space-between;
+                background-color: rgb(236 236 236);
+            }
+            .navbar {
+                    background: greenyellow;
+                    padding: 15px;
+                    color: white;
+                    font-size: 20px;
+                    height: 30px;
+                    text-align: center; 
+            }
+        
+        .min-navbar .logo a {
+            font-weight: bold;
+            text-decoration: none;
+            color: black;
+        }
+        
+        .icons {
+            font-size: 1.3rem;
+            /* border: 1px solid #000; */
+            text-align: center;
+            padding: 5px 0;
+        }
+        
+            /* Optional: Make the nav bar wrap cleanly */
+            @media (max-width: 768px) {
+              nav ul {
+                flex-direction: column;
+              }
+            }
+            .container h1{
+                color: rgb(198, 96, 96);
+                text-align: center;
+            }
+            .container p{
+                text-align: center;
+                color: #444;
+            }  
+          
+                
+            .footer-container {
+              display: grid;
+              grid-template-columns: auto auto auto auto auto;
+              background: rgb(64, 36, 17);
+              color: white;
+              font-size: 20px;
+              padding: 20px;
+              gap: 50px;
+            }
+        
+            .footer-container p {
+              white-space: pre-line;
+              margin: 0;
+            }
+        
+            h4, h6 {
+              margin: 10px 0;
+            }
+        .container {
+          border: 1px solid #000;
+        }
+        
+        .images{
+          /* border: 1px solid #000; */
+          width: 70%;
+          /* padding: 20px; */
+          display: flex;
+          flex-wrap: wrap;
+
+          justify-content: space-between;
+        }
+
+
+        .img-div{
+            border: 1px solid #c23737;
+            width: 22%;
+            /* justify-content: center; */
+            text-align: center;
+        }
+
+        .img-div img{
+            /* width: 30%; */
+            width: 250px;
+        }
+
+
+ /* Optional: Make the nav bar wrap cleanly */
+ @media (max-width: 768px) {
+      nav ul {
+        flex-direction: column;
+      }
+    }
+    .container h1{
+        color: rgb(198, 96, 96);
+        text-align: center;
+    }
+    .container p{
+        text-align: center;
+    }
+        
+        
+          
+     .filter{
+        width: 20%;
+        height: max-content;
+        height: max-content;
+     }   
+    .maindiv{
+      border: 1px solid #000;
+      width: 100%;
+      display: flex;
+    }
+
+
+    /* sidebar */
+
+    .filter-section {
+      width: 300px;
+      font-family: Arial, sans-serif;
+      border-right: 1px solid #ccc;
+      padding: 10px;
+    }
+
+    .filter-title {
+      font-weight: bold;
+      font-size: 18px;
+      color: darkred;
+      margin-bottom: 10px;
+    }
+
+    .dropdown {
+      margin-bottom: 15px;
+    }
+
+    .dropdown-toggle {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      cursor: pointer;
+      font-weight: bold;
+      padding: 10px 0;
+      border-bottom: 1px solid #ccc;
+    }
+
+    .dropdown1-content {
+      display: none;
+      padding-left: 10px;
+    }
+
+    .dropdown1-content.show {
+      display: block;
+    }
+
+    .checkbox {
+      margin: 5px 0;
+    }
+
+    .price-range {
+      padding-top: 10px;
+    }
+  
+            </style>
+</head>
+<body>
+    
+    <div class="navbar">Use code 'FAB10' & get FLAT 10% OFF* on min. purchase of ₹999/- Learn more</div>
+   
+    <div class="min-navbar">
+       <div class="logo">
+           <img src="/banner/logo  house of canday.avif" alt="">
+       </div>
+   <div class="content">
+       <nav>
+         <ul>
+           <li><a href="#">Home</a></li>
+           <li class="dropdown">
+             <a href="#" class="dropbtn">Buy Candy</a>
+             <div class="dropdown-content">
+               <a href="chocolate-bars.html">Chocolate Bars</a>
+               <a href="All candy.html">All candy</a>
+               <a href="New Arrivals.html">New Arrivals</a>
+               <a href="Bestseller.html">Bestseller</a>
+               <a href="Crazy Candy.html">Crazy Candy</a>
+               <a href="Chocolates.html">Chocolates</a>
+               <a href="Chombos.html">Chombos</a>
+               
+
+             </div>
+           </li>
+           <li><a href="gift-boxes.html">Gift Boxes</a></li>
+           <li><a href="merchandise.html">Merchandise</a></li>
+           <li><a href="order-in-bulk-20-off.html">Order in Bulk 20% OFF</a></li>
+           <li><a href="gift-voucher.html">Gift Voucher</a></li>
+     
+           <li class="dropdown">
+             <a href="#" class="dropbtn">Events</a>
+             <div class="dropdown-content">
+               <a href="birthday-parties.html">birthday-parties</a>
+               <a href="baby-showers.html">baby-showers</a>
+               <a href="corporate-events.html">corporate-events</a>
+               </div>
+           </li>
+           <li><a href="own-a-franchise.html">Own a Franchise</a></li>
+           <li><a href="Store Locator.html">Store Locator</a></li>
+         </ul>
+       </nav>
+     </div>
+     <div class="icons">
+
+       <i class="fa-solid fa-magnifying-glass"></i>
+       <i class="fa-regular fa-user"></i>
+
+       </div>
+</div>
+
+
+
+
+<div class="container">
+    <h1>Buy Candy</h1>
+    <p>Open your doors to the world of premium candies in India with House of Candy. Perfect sweet delectables for any<br>occasion. Various quantity options to order from. Buy our bestsellers - Gummy Bears, Marshmallows, Chocolates<br> and more.</p>
+</div>
+
+
+
+
+<div class="maindiv">
+
+
+<div class="filter">
+
+
+
+    
+<div class="filter-section">
+    <div class="filter-title">Filters</div>
+  
+    <div class="sidebar-dropdown">
+      <div class="dropdown-toggle" onclick="toggleDropdown('typeDropdown')">
+        Type <span>&#9660;</span>
+      </div>
+      <div class="dropdown1-content" id="typeDropdown">
+        <div class="checkbox"><input type="checkbox"> * Non Veg(15)</div>
+        <div class="checkbox"><input type="checkbox"> * Non- Veg (1)</div>
+        <div class="checkbox"><input type="checkbox"> * Non-Veg (2)</div>
+        <div class="checkbox"><input type="checkbox"> * Veg (22)</div>
+      </div>
+    </div>
+  
+    <div class="sidebar-dropdown">
+      <div class="dropdown-toggle" onclick="toggleDropdown('categoryDropdown')">
+        Category <span>&#9660;</span>
+      </div>
+      <div class="dropdown1-content" id="categoryDropdown">
+        <div class="checkbox"><input type="checkbox"> * Chocolate (5)</div>
+        <div class="checkbox"><input type="checkbox"> * Combo (1)</div>
+        <div class="checkbox"><input type="checkbox"> * Crazy Candies (1)</div>
+        <div class="checkbox"><input type="checkbox"> * Fizzy (13)</div>
+        <div class="checkbox"><input type="checkbox"> * Gift Box (2)</div>
+        <div class="checkbox"><input type="checkbox"> * Gift Boxes (11)</div>
+        <div class="checkbox"><input type="checkbox"> * Gums and Jellies (6)</div>
+        <div class="checkbox"><input type="checkbox"> * Hard Boil (1)</div>
+      </div>
+    </div>
+  
+    <div class="sidebar-dropdown">
+      <div class="dropdown-toggle" onclick="toggleDropdown('availabilityDropdown')">
+        Availability <span>&#9660;</span>
+      </div>
+      <div class="dropdown1-content" id="availabilityDropdown">
+        <div class="checkbox"><input type="checkbox"> * In stock (53)</div>
+        <div class="checkbox"><input type="checkbox"> * Out of stock (0)</div>
+      </div>
+    </div>
+  
+    <div class="sidebar-dropdown">
+      <div class="dropdown-toggle" onclick="toggleDropdown('priceDropdown')">
+        Price <span>&#9660;</span>
+      </div>
+      <div class="dropdown1-content" id="priceDropdown">
+        <div class="price-range">
+          ₹ <input type="number" min="0" max="1399" value="0"> to ₹ <input type="number" min="0" max="1399" value="1399">
+        </div>
+      </div>
+    </div>
+  </div>
+  
+
+</div>
+
+   
+
+<div class="images">
+
+
+    <div class="img-div">
+        <img src="/show more2/pink&white marshmallows1.webp" alt="Funny Faces">
+        <p>Funny Faces Chewy Candy</p>
+        <h5>Rs.200.00</h5>
+    </div>
+    <div class="img-div">
+        <img src="/show more2/dark chocolate almonds1.webp" alt="Chocolates">
+        <p>Double Dares Jelly Beans Cup</p>
+        <h5>Rs.200.00</h5>
+    </div>
+    <div class="img-div">
+        <img src="/show more2/fizzy cola bottle1.webp" alt="Marshmallow">
+        <p>Candy Emporium Acrylic Bag-Non Veg</p>
+        <h5>Rs.1,199.00</h5>
+    </div>
+    <div class="img-div">
+        <img src="/show more2/raspberry1.webp" alt="New Arrivals Again">
+        <p>OG Lollipop (Pack of 3)</p>
+        <h5>Rs.300.00</h5>
+    </div>
+
+
+    <div class="img-div">
+        <img src="/show more2/pink&white marshmallows1.webp" alt="Funny Faces">
+        <p>Funny Faces Chewy Candy</p>
+        <h5>Rs.200.00</h5>
+    </div>
+
+    <div class="img-div">
+        <img src="/show more2/dark chocolate almonds1.webp" alt="Chocolates">
+        <p>Double Dares Jelly Beans Cup</p>
+        <h5>Rs.200.00</h5>
+    </div>
+
+    <div class="img-div">
+        <img src="/show more2/fizzy cola bottle1.webp" alt="Marshmallow">
+        <p>Candy Emporium Acrylic Bag-Non Veg</p>
+        <h5>Rs.1,199.00</h5>
+    </div>
+
+    <div class="img-div">
+        <img src="/show more2/raspberry1.webp" alt="New Arrivals Again">
+        <p>OG Lollipop (Pack of 3)</p>
+        <h5>Rs.300.00</h5>
+    </div>
+
+    <div class="img-div">
+        <img src="/show more2/fizzy cola bottle1.webp" alt="Marshmallow">
+        <p>Candy Emporium Acrylic Bag-Non Veg</p>
+        <h5>Rs.1,199.00</h5>
+    </div>
+
+    <div class="img-div">
+        <img src="/show more2/raspberry1.webp" alt="New Arrivals Again">
+        <p>OG Lollipop (Pack of 3)</p>
+        <h5>Rs.300.00</h5>
+    </div>
+
+
+    <div class="img-div">
+        <img src="/show more2/fizzy cola bottle1.webp" alt="Marshmallow">
+        <p>Candy Emporium Acrylic Bag-Non Veg</p>
+        <h5>Rs.1,199.00</h5>
+    </div>
+
+    <div class="img-div">
+        <img src="/show more2/raspberry1.webp" alt="New Arrivals Again">
+        <p>OG Lollipop (Pack of 3)</p>
+        <h5>Rs.300.00</h5>
+    </div>
+
+
+    <div class="img-div">
+        <img src="/show more2/fizzy cola bottle1.webp" alt="Marshmallow">
+        <p>Candy Emporium Acrylic Bag-Non Veg</p>
+        <h5>Rs.1,199.00</h5>
+    </div>
+
+    <div class="img-div">
+        <img src="/show more2/raspberry1.webp" alt="New Arrivals Again">
+        <p>OG Lollipop (Pack of 3)</p>
+        <h5>Rs.300.00</h5>
+    </div>
+
+
+    <div class="img-div">
+        <img src="/show more2/fizzy cola bottle1.webp" alt="Marshmallow">
+        <p>Candy Emporium Acrylic Bag-Non Veg</p>
+        <h5>Rs.1,199.00</h5>
+    </div>
+
+    <div class="img-div">
+        <img src="/show more2/raspberry1.webp" alt="New Arrivals Again">
+        <p>OG Lollipop (Pack of 3)</p>
+        <h5>Rs.300.00</h5>
+    </div>
+
+
+    <div class="img-div">
+        <img src="/show more2/fizzy cola bottle1.webp" alt="Marshmallow">
+        <p>Candy Emporium Acrylic Bag-Non Veg</p>
+        <h5>Rs.1,199.00</h5>
+    </div>
+
+    <div class="img-div">
+        <img src="/show more2/raspberry1.webp" alt="New Arrivals Again">
+        <p>OG Lollipop (Pack of 3)</p>
+        <h5>Rs.300.00</h5>
+    </div>
+
+
+    <div class="img-div">
+        <img src="/show more2/fizzy cola bottle1.webp" alt="Marshmallow">
+        <p>Candy Emporium Acrylic Bag-Non Veg</p>
+        <h5>Rs.1,199.00</h5>
+    </div>
+
+    <div class="img-div">
+        <img src="/show more2/raspberry1.webp" alt="New Arrivals Again">
+        <p>OG Lollipop (Pack of 3)</p>
+        <h5>Rs.300.00</h5>
+    </div>
+
+
+   
+
+
+
+    
+
+</div>
+</div>
+
+
+
+<script>
+    function toggleDropdown(id) {
+      const element = document.getElementById(id);
+      element.classList.toggle("show");
+    }
+  </script>
+</body>
+</html>

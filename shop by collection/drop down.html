@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Filter Dropdown</title>
+  <style>
+    .filter-section {
+      width: 300px;
+      font-family: Arial, sans-serif;
+      border-right: 1px solid #ccc;
+      padding: 10px;
+    }
+
+    .filter-title {
+      font-weight: bold;
+      font-size: 18px;
+      color: darkred;
+      margin-bottom: 10px;
+    }
+
+    .dropdown {
+      margin-bottom: 15px;
+    }
+
+    .dropdown-toggle {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      cursor: pointer;
+      font-weight: bold;
+      padding: 10px 0;
+      border-bottom: 1px solid #ccc;
+    }
+
+    .dropdown-content {
+      display: none;
+      padding-left: 10px;
+    }
+
+    .dropdown-content.show {
+      display: block;
+    }
+
+    .checkbox {
+      margin: 5px 0;
+    }
+
+    .price-range {
+      padding-top: 10px;
+    }
+  </style>
+</head>
+<body>
+
+<div class="filter-section">
+  <div class="filter-title">Filters</div>
+
+  <div class="dropdown">
+    <div class="dropdown-toggle" onclick="toggleDropdown('typeDropdown')">
+      Type <span>&#9660;</span>
+    </div>
+    <div class="dropdown-content" id="typeDropdown">
+      <!-- Add type options here -->
+      <div class="checkbox"><input type="checkbox"> * Non Veg(20)</div>
+      <div class="checkbox"><input type="checkbox"> * Veg (51)</div>
+    </div>
+  </div>
+
+  <div class="dropdown">
+    <div class="dropdown-toggle" onclick="toggleDropdown('categoryDropdown')">
+      Category <span>&#9660;</span>
+    </div>
+    <div class="dropdown-content" id="categoryDropdown">
+      <!-- Add category options here -->
+      <div class="checkbox"><input type="checkbox"> * Chocolate (3)</div>
+      <div class="checkbox"><input type="checkbox"> * chocolates (1)</div>
+      <div class="checkbox"><input type="checkbox"> * Crazy Candies (1)</div>
+      <div class="checkbox"><input type="checkbox"> * Fizzy (10)</div>
+      <div class="checkbox"><input type="checkbox"> * Gift Box (2)</div>
+      <div class="checkbox"><input type="checkbox"> * Gift Boxes (10)</div>
+      <div class="checkbox"><input type="checkbox"> * Gums and Jellies (11)</div>
+      <div class="checkbox"><input type="checkbox"> * Hard Boil (1)</div>
+      <div class="checkbox"><input type="checkbox"> * Marshmallow (2)</div>
+    </div>
+  </div>
+
+  <div class="dropdown">
+    <div class="dropdown-toggle" onclick="toggleDropdown('availabilityDropdown')">
+      Availability <span>&#9660;</span>
+    </div>
+    <div class="dropdown-content" id="availabilityDropdown">
+      <div class="checkbox"><input type="checkbox"> * In stock (48)</div>
+      <div class="checkbox"><input type="checkbox"> * Out of stock (12)</div>
+    </div>
+  </div>
+
+  <div class="dropdown">
+    <div class="dropdown-toggle" onclick="toggleDropdown('priceDropdown')">
+      Price <span>&#9660;</span>
+    </div>
+    <div class="dropdown-content" id="priceDropdown">
+      <div class="price-range">
+        ₹ <input type="number" min="0" max="1399" value="0"> to ₹ <input type="number" min="0" max="1399" value="1399">
+      </div>
+    </div>
+  </div>
+</div>
+
+<script>
+  function toggleDropdown(id) {
+    const element = document.getElementById(id);
+    element.classList.toggle("show");
+  }
+</script>
+
+</body>
+</html>

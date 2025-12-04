@@ -1,0 +1,702 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <style>
+
+     
+    /* navbar */
+    body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        background-color: #fff;
+      }
+      nav ul {
+        list-style-type: none;
+        margin: 0;
+        padding: 0;
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+      }
+  
+      .content{
+        /* border: 1px solid #000; */
+        width: 80%;
+        
+      }
+      nav ul li {
+        position: relative;
+        /* border: 1px solid #000; */
+  
+      }
+       nav ul li a {
+        display: block;
+        color: black;
+        padding:  10px;
+        text-decoration: none;
+      }
+      nav ul li a:hover {
+        background-color: #555;
+      }
+     .dropdown-content {
+        display: none;
+        position: absolute;
+        background-color: #444;
+        min-width: 200px;
+        z-index: 1;
+        top: 100%;
+        left: 0;
+      }
+      .dropdown-content a {
+        padding: 12px 10px;
+        color: white;
+        text-decoration: none;
+        display: block;
+       
+      }
+  
+      .dropdown-content a:hover {
+        background-color: #666;
+      }
+  
+      .dropdown:hover .dropdown-content {
+        display: block;
+      }
+  
+      .min-navbar{
+          display: flex;
+          justify-content: space-between;
+          background-color: rgb(236 236 236);
+      }
+      .navbar {
+              background: greenyellow;
+              padding: 15px;
+              color: white;
+              font-size: 20px;
+              height: 30px;
+              text-align: center; 
+      }
+  
+  .min-navbar .logo a {
+      font-weight: bold;
+      text-decoration: none;
+      color: black;
+  }
+  
+  .icons {
+  font-size: 1.3rem;
+  /* border: 1px solid #000; */
+  text-align: center;
+  padding: 5px 0;
+  width: 10%;
+  display: flex; 
+  justify-content: space-around;
+}
+
+
+  
+      /* Optional: Make the nav bar wrap cleanly */
+      @media (max-width: 768px) {
+        nav ul {
+          flex-direction: column;
+        }
+      }
+
+      /* navbar close */
+          
+     /* body */
+
+
+.product-container {
+  display: flex;
+  gap: 30px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.product-card {
+  width: 220px;
+  text-align: center;
+  position: relative;
+}
+
+.label {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  background: #800020;
+  color: white;
+  font-size: 12px;
+  padding: 4px 8px;
+  border-radius: 4px;
+  z-index: 2;
+}
+
+.image-wrapper {
+  position: relative;
+  width: 100%;
+  height: 220px;
+  overflow: hidden;
+}
+
+.image-wrapper img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: opacity 0.3s ease;
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+
+.main-img {
+  opacity: 1;
+  z-index: 1;
+}
+
+.hover-img {
+  opacity: 0;
+  z-index: 2;
+}
+
+.image-wrapper:hover .main-img {
+  opacity: 0;
+}
+
+.image-wrapper:hover .hover-img {
+  opacity: 1;
+}
+
+h3 {
+  font-size: 14px;
+  margin: 10px 0 5px;
+}
+
+.price {
+  color: #800020;
+  font-weight: bold;
+}
+
+.old-price {
+  text-decoration: line-through;
+  color: #888;
+  margin-left: 5px;
+}
+
+/* body */
+
+
+
+.container {
+            max-width: 1200px;
+            margin: 20px auto;
+            background-color: #fff;
+            padding: 20px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        }
+
+        h1 {
+            color: #e44d26;
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        .section-intro {
+            text-align: center;
+            color: #333;
+            margin-bottom: 30px;
+        }
+
+        .product-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        .product-card {
+            border: 1px solid #ddd;
+            padding: 15px;
+            text-align: center;
+        }
+
+        .product-image-container {
+            position: relative;
+            overflow: hidden;
+            margin-bottom: 10px;
+        }
+
+        .product-image {
+            max-width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        .sale-badge {
+            position: absolute;
+            top: 10px;
+            left: 10px;
+            background-color: #f0ad4e;
+            color: white;
+            padding: 5px 10px;
+            border-radius: 5px;
+            font-size: 0.8em;
+        }
+
+        .product-title {
+            font-size: 0.9em;
+            margin-bottom: 5px;
+            color: #333;
+        }
+
+        .product-price {
+            font-size: 0.8em;
+            color: #777;
+            margin-bottom: 5px;
+        }
+
+        .product-price .original-price {
+            text-decoration: line-through;
+            color: #999;
+        }
+
+        .add-to-cart-button {
+            background-color: #5cb85c;
+            color: white;
+            border: none;
+            padding: 8px 15px;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 0.9em;
+        }
+
+        .add-to-cart-button:hover {
+            background-color: #4cae4c;
+        }
+
+        .filters-section {
+            border: 1px solid #ddd;
+            padding: 15px;
+            margin-bottom: 20px;
+        }
+
+        .filter-group {
+            margin-bottom: 15px;
+        }
+
+        .filter-group h3 {
+            font-size: 1em;
+            margin-top: 0;
+            margin-bottom: 10px;
+            color: #333;
+        }
+
+        .filter-options label {
+            display: block;
+            margin-bottom: 5px;
+            font-size: 0.9em;
+            color: #555;
+        }
+
+        .pagination {
+            text-align: center;
+            margin-top: 20px;
+        }
+
+        .pagination button {
+            padding: 8px 12px;
+            margin: 0 5px;
+            border: 1px solid #ddd;
+            background-color: white;
+            cursor: pointer;
+            border-radius: 5px;
+            font-size: 0.9em;
+        }
+
+        .pagination button.active {
+            background-color: #e44d26;
+            color: white;
+            border-color: #e44d26;
+        }
+
+        .sort-by {
+            text-align: right;
+            margin-bottom: 10px;
+            font-size: 0.9em;
+            color: #555;
+        }
+
+        .sort-by select {
+            padding: 5px;
+            border: 1px solid #ddd;
+            border-radius: 3px;
+        }
+
+
+  
+  /* footer */
+
+  .footer-container {
+            background-color: #800040; 
+            color: white;
+            padding: 20px;
+        }
+        .footer-columns {
+            display: flex;
+            justify-content: space-around;
+            flex-wrap: wrap; 
+        }
+        .footer-column {
+            margin-bottom: 20px;
+        }
+        .footer-column h3 {
+            margin-bottom: 10px;
+        }
+        .footer-column ul {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+        .footer-column li {
+            margin-bottom: 5px;
+        }
+        .newsletter {
+            display: flex;
+            align-items: center;
+        }
+        .newsletter input[type="email"] {
+            padding: 8px;
+            border: 1px solid #ccc;
+            border-radius: 5px 0 0 5px;
+        }
+        .newsletter button {
+            padding: 8px 15px;
+            background-color: transparent;
+            color: white;
+            border: 1px solid #ccc;
+            border-left: none;
+            border-radius: 0 5px 5px 0;
+            cursor: pointer;
+        }
+        .social-icons {
+            display: flex;
+        }
+        .social-icons a {
+            display: inline-block;
+            width: 30px;
+            height: 30px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            text-align: center;
+            line-height: 30px;
+            margin-right: 5px;
+            text-decoration: none;
+            color: white;
+            font-size: 18px;
+        }
+        .copyright {
+            text-align: center;
+            padding-top: 10px;
+        }
+
+        /* Responsive adjustments */
+        @media (max-width: 768px) {
+            .footer-columns {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+            .footer-column {
+                width: 100%;
+            }
+        }
+
+
+
+
+</style>
+</head>
+<body>
+    
+    
+    <div class="navbar">Use code 'FAB10' & get FLAT 10% OFF* on min. purchase of ₹999/- Learn more</div>
+   
+    <div class="min-navbar">
+       <div class="logo">
+           <img src="/banner/logo  house of canday.avif" alt="House of Candies">
+       </div>
+   <div class="content">
+       <nav>
+         <ul>
+           <li><a class="line1" href="#">Home</a></li>
+           <li class="dropdown">
+             <a class="line2" href="#" class="dropbtn">Buy Candy</a>
+             <div class="dropdown-content">
+               <a href="chocolate-bars.html">Chocolate Bars</a>
+               <a href="All candy.html">All candy</a>
+               <a href="New Arrivals.html">New Arrivals</a>
+               <a href="Bestseller.html">Bestseller</a>
+               <a href="Crazy Candy.html">Crazy Candy</a>
+               <a href="Chocolates.html">Chocolates</a>
+               <a href="Chombos.html">Chombos</a>
+               
+
+             </div>
+           </li>
+           <li><a class="line3" href="gift boxes1.html">Gift Boxes</a></li>
+           <li><a class="line4" href="merchandise.html">Merchandise</a></li>
+           <li><a class="line5" href="order in bulk.html">Order in Bulk 20% OFF</a></li>
+           <li><a class="line6" href="gift voucher.html">Gift Voucher</a></li>
+     
+           <li class="dropdown">
+             <a class="line7" href="#" class="dropbtn">Events</a>
+             <div class="dropdown-content">
+               <a href="events bp.html">birthday-parties</a>
+               <a href="events bs.html">baby-showers</a>
+               <a href="events ce.html">corporate-events</a>
+               </div>
+           </li>
+            <li><a class="line8" href="events bp/own a franechise.html">Own a Franechise</a></li>
+         </ul>
+       </nav>
+     </div>
+     <div class="icons">
+
+       <i class="fa-solid fa-magnifying-glass"></i>
+       <i class="fa-regular fa-user"></i>
+        <i class="fa-solid fa-cart-shopping"></i>
+
+       </div>
+</div>
+
+
+
+<div class="container">
+  <h1>Order in Bulk</h1>
+  <div class="section-intro">
+      <p>Explore House of Candy's premium candies and chocolates from around the world. Order your favourite candies in bulk. They make ideal gifting solutions and desserts for any occasion.</p>
+  </div>
+
+  <div style="display: flex;">
+      <div style="width: 200px; margin-right: 20px;">
+          <div class="filters-section">
+              <h3>Filters</h3>
+              <div class="filter-group">
+                  <h3>Type</h3>
+                  <div class="filter-options">
+                      <label><input type="checkbox"> Gummy</label>
+                      <label><input type="checkbox"> Chocolate</label>
+                      <label><input type="checkbox"> Jellies</label>
+                      </div>
+              </div>
+              <div class="filter-group">
+                  <h3>Category</h3>
+                  <div class="filter-options">
+                      <label><input type="checkbox"> Fruit Flavored</label>
+                      <label><input type="checkbox"> Sour</label>
+                      <label><input type="checkbox"> Mixed</label>
+                  </div>
+              </div>
+              <div class="filter-group">
+                  <h3>Availability</h3>
+                  <div class="filter-options">
+                      <label><input type="checkbox"> In Stock</label>
+                      <label><input type="checkbox"> Out of Stock</label>
+                  </div>
+              </div>
+              <div class="filter-group">
+                  <h3>Price</h3>
+                  <div class="filter-options">
+                      <label><input type="checkbox"> Rs. 500 - Rs. 1000</label>
+                      <label><input type="checkbox"> Rs. 1000 - Rs. 2000</label>
+                      <label><input type="checkbox"> Above Rs. 2000</label>
+                  </div>
+              </div>
+          </div>
+      </div>
+
+      <div style="flex-grow: 1;">
+          <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 10px;">
+              <div>24 products</div>
+              <div class="sort-by">
+                  Sort by:
+                  <select>
+                      <option>Best Selling</option>
+                      <option>Price: Low to High</option>
+                      <option>Price: High to Low</option>
+                      <option>Alphabetical</option>
+                  </select>
+              </div>
+          </div>
+
+          <div class="product-grid">
+              <div class="product-card">
+                  <div class="product-image-container">
+                      <img src="./chocolates/blackcurrent white compound candy pocket1.webp" alt="Giant Strawberry Jumbo Pack - 1kg" class="product-image">
+                      <span class="sale-badge">Save Rs. 440.00</span>
+                  </div>
+                  <h3 class="product-title">Giant Strawberry Jumbo Pack - 1kg</h3>
+                  <p class="product-price"><span class="original-price">Rs. 1,740.00</span> Rs. 1,300.00</p>
+              </div>
+
+              <div class="product-card">
+                  <div class="product-image-container">
+                      <img src="./chocolates/chocolate butter1.webp" alt="Sour Tongue Jumbo Pack - 1kg" class="product-image">
+                      <span class="sale-badge">Save Rs. 440.00</span>
+                  </div>
+                  <h3 class="product-title">Sour Tongue Jumbo Pack - 1kg</h3>
+                  <p class="product-price"><span class="original-price">Rs. 1,740.00</span> Rs. 1,300.00</p>
+              </div>
+
+              <div class="product-card">
+                  <div class="product-image-container">
+                      <img src="./chocolates/chocolate fudge1.webp" alt="Fruit Jellies Jumbo Pack - 1kg" class="product-image">
+                      <span class="sale-badge">Save Rs. 440.00</span>
+                  </div>
+                  <h3 class="product-title">Fruit Jellies Jumbo Pack - 1kg</h3>
+                  <p class="product-price"><span class="original-price">Rs. 1,740.00</span> Rs. 1,300.00</p>
+              </div>
+
+              <div class="product-card">
+                  <div class="product-image-container">
+                      <img src="./chocolates/dark chocolate3.webp" alt="Candy Watches Jumbo Pack - 1kg" class="product-image">
+                      <span class="sale-badge">Save Rs. 440.00</span>
+                  </div>
+                  <h3 class="product-title">Candy Watches Jumbo Pack - 1kg</h3>
+                  <p class="product-price"><span class="original-price">Rs. 1,740.00</span> Rs. 1,300.00</p>
+              </div>
+
+              <div class="product-card">
+                  <div class="product-image-container">
+                      <img src="./chocolates/dark chocolate2.webp" alt="Giant Strawberry Jumbo Pack - 1kg" class="product-image">
+                      <span class="sale-badge">Save Rs. 440.00</span>
+                  </div>
+                  <h3 class="product-title">Giant Strawberry Jumbo Pack - 1kg</h3>
+                  <p class="product-price"><span class="original-price">Rs. 1,740.00</span> Rs. 1,300.00</p>
+              </div>
+
+              <div class="product-card">
+                  <div class="product-image-container">
+                      <img src="./chocolates/mango white box3.webp" alt="Giant Blueberry Cable Jumbo Pack - 1kg" class="product-image">
+                      <span class="sale-badge">Save Rs. 440.00</span>
+                  </div>
+                  <h3 class="product-title">Giant Blueberry Cable Jumbo Pack - 1kg</h3>
+                  <p class="product-price"><span class="original-price">Rs. 1,740.00</span> Rs. 1,300.00</p>
+              </div>
+
+              <div class="product-card">
+                  <div class="product-image-container">
+                      <img src="./combos/fruit attack non-veg5.webp" alt="Fizzy Strawberry Jumbo Pack - 1kg" class="product-image">
+                      <button class="add-to-cart-button">+ Add to cart</button>
+                      <span class="sale-badge">Save Rs. 440.00</span>
+                  </div>
+                  <h3 class="product-title">Fizzy Strawberry Jumbo Pack - 1kg</h3>
+                  <p class="product-price"><span class="original-price">Rs. 1,740.00</span> Rs. 1,300.00</p>
+              </div>
+
+              <div class="product-card">
+                  <div class="product-image-container">
+                      <img src="./combos/fruit attack non-veg6.webp" alt="Assorted Gummy Bears Jumbo Pack - 1kg" class="product-image">
+                      <span class="sale-badge">Save Rs. 440.00</span>
+                  </div>
+                  <h3 class="product-title">Assorted Gummy Bears Jumbo Pack - 1kg</h3>
+                  <p class="product-price"><span class="original-price">Rs. 1,740.00</span> Rs. 1,300.00</p>
+              </div>
+
+              <div class="product-card">
+                  <div class="product-image-container">
+                      <img src="./banner/New_Arrival_Banner.webp" alt="Apple Belt Jumbo Pack - 1kg" class="product-image">
+                      <span class="sale-badge">Save Rs. 440.00</span>
+                  </div>
+                  <h3 class="product-title">Apple Belt Jumbo Pack - 1kg</h3>
+                  <p class="product-price"><span class="original-price">Rs. 1,740.00</span> Rs. 1,300.00</p>
+              </div>
+
+              <div class="product-card">
+                  <div class="product-image-container">
+                      <img src="./combos/fruit attack non-veg3.webp" alt="Giant Apple Cable Jumbo Pack - 1kg" class="product-image">
+                      <span class="sale-badge">Save Rs. 440.00</span>
+                  </div>
+                  <h3 class="product-title">Giant Apple Cable Jumbo Pack - 1kg</h3>
+                  <p class="product-price"><span class="original-price">Rs. 1,740.00</span> Rs. 1,300.00</p>
+              </div>
+          </div>
+
+          <div class="pagination">
+              <button>&lt;</button>
+              <button class="active">1</button>
+              <button>&gt;</button>
+          </div>
+      </div>
+  </div>
+</div>
+
+
+
+<div class="footer-container" id="pageFooter">
+  <div class="footer-columns">
+      <div class="footer-column">
+          <h3>MAIN MENU</h3>
+          <ul>
+              <li>Home</li>
+              <li>Buy Candy</li>
+              <li>Crazy Candies</li>
+              <li>Merchandise</li>
+              <li>Special Orders</li>
+              <li>Events</li>
+              <li>Own a Franchise</li>
+              <li>Store Locator</li>
+          </ul>
+      </div>
+      <div class="footer-column">
+          <h3>EVENTS</h3>
+          <ul>
+              <li>Birthday Parties</li>
+              <li>Baby Showers</li>
+              <li>Company Events</li>
+              <li>Custom Packaging</li>
+              <li>Wedding Gifts</li>
+              <li>Bulk Orders</li>
+          </ul>
+      </div>
+      <div class="footer-column">
+          <h3>CUSTOMER SERVICE</h3>
+          <ul>
+              <li>About Us</li>
+              <li>FAQ</li>
+              <li>Contact us</li>
+              <li>Return Policies</li>
+              <li>Privacy Policies</li>
+              <li>Blog</li>
+              <li>Store Locator</li>
+              <li>News</li>
+              <li>Terms & Conditions</li>
+              <li>Media Mentions</li>
+          </ul>
+      </div>
+      <div class="footer-column">
+          <h3>SIGNUP FOR OUR NEWSLETTER</h3>
+          <div class="newsletter">
+              <input type="email" placeholder="Your e-mail">
+              <button>></button>
+          </div>
+      </div>
+      <div class="footer-column">
+          <h3>STAY CONNECTED</h3>
+          <div class="social-icons">
+               <a href="https://www.facebook.com/houseofcandyin"><i class="fa-brands fa-facebook-f"></i></a>
+                <a href="https://www.instagram.com/houseofcandyindia/"><i class="fa-brands fa-instagram"></i></a>
+                <a href="https://www.youtube.com/channel/UCZk0kjAE1C4V2ZuxtM8Lt0A"><i class="fa-brands fa-youtube"></i></a>
+          </div>
+      </div>
+  </div>
+  <div class="copyright">
+      © House Of Candy
+  </div>
+</div>
+
+
+</body>
+</html>

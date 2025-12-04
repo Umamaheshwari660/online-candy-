@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        
+  let data = [{
+    "id": 1,
+    "name": "Gummy Bears",
+    "price": "Rs.200.00",
+    "image": "/gift boxes/candy emporium1.webp",
+    "description": "Chewy fruity bears"
+  },
+  {
+    "id": 2,
+    "name": "Lollipop",
+    "price": "Rs.200.00",
+    "image": "/show more1/dark chocolate almonds1.webp",
+    "description": "Colorful and sweet"
+  },
+  {
+    "id": 3,
+    "name": "Chocolate Bar",
+    "price": "Rs.1,199.00",
+    "image": "/show more1/gummy bear1.webp",
+    "description": "Rich milk chocolate"
+  }
+]
+
+const container = document.getElementById("candy-list");
+
+    data.forEach(candy => {
+      const div = document.createElement("div");
+      div.className = "candy-card";
+      div.innerHTML = `
+        <img src="${candy.image}" alt="${candy.name}">
+        <h3>${candy.name}</h3>
+        <p><strong>Price:</strong> ${candy.price}</p>
+        <p>${candy.description}</p>
+      `;
+      container.appendChild(div);
+    });
+
+    </script>
+</body>
+</html>

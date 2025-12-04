@@ -1,0 +1,436 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>House of Candy</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <style>
+
+body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #fff;
+    }
+    nav ul {
+      list-style-type: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+    }
+    nav ul li {
+      position: relative;
+    }
+     nav ul li a {
+      display: block;
+      color: black;
+      padding: 14px 20px;
+      text-decoration: none;
+    }
+    nav ul li a:hover {
+      background-color: #555;
+    }
+   .dropdown-content {
+      display: none;
+      position: absolute;
+      background-color: #444;
+      min-width: 200px;
+      z-index: 1;
+      top: 100%;
+      left: 0;
+    }
+    .dropdown-content a {
+      padding: 12px 16px;
+      color: white;
+      text-decoration: none;
+      display: block;
+    }
+
+    .dropdown-content a:hover {
+      background-color: #666;
+    }
+
+    .dropdown:hover .dropdown-content {
+      display: block;
+    }
+
+    .min-navbar{
+        display: flex;
+        justify-content: space-between;
+        background-color: rgb(236 236 236);
+    }
+    .navbar {
+            background: greenyellow;
+            padding: 15px;
+            color: white;
+            font-size: 20px;
+            height: 30px;
+            text-align: center; 
+    }
+
+.min-navbar .logo a {
+    font-weight: bold;
+    text-decoration: none;
+    color: black;
+}
+
+.icons {
+    font-size: 1.3rem;
+    /* border: 1px solid #000; */
+    text-align: center;
+    padding: 5px 0;
+}
+
+    /* Optional: Make the nav bar wrap cleanly */
+    @media (max-width: 768px) {
+      nav ul {
+        flex-direction: column;
+      }
+    }
+  .slideshow{
+    max-width: 80%;
+     height: 500px;
+    }
+
+    .slide {
+      position: absolute;
+      top: 140px;
+      left: 0;
+      width: 100%;
+      height: 70%;
+      object-fit: cover;
+      opacity: 0;
+      animation: fade 8s infinite;
+      z-index: 0;
+    }
+
+    .slide1 { animation-delay: 0s; }
+    .slide2 { animation-delay: 4s; }
+    .slide3 { animation-delay: 6s; }
+    .slide4 { animation-delay: 8s; }
+
+    @keyframes fade {
+      0% { opacity: 0; }
+      5% { opacity: 1; }
+      25% { opacity: 1; }
+      30% { opacity: 0; }
+      100% { opacity: 0; }
+    }
+
+        .icons {
+            text-align: center;
+            padding: 10px;
+        }
+        .icons i {
+            margin: 0 10px;
+            font-size: 24px;
+        }
+        .heading h1{
+            color: red;
+            text-align: center;
+        }
+        .heading1 h1{
+          text-align: center;
+          color: red;
+        }
+        .newarrivals-container,img{
+                width: 20vw;
+        }
+        .newarrivals-container{
+            display: flex;
+            gap: 50px;
+            
+        }
+         .images, .images1,.images2,.images3,.images4 {
+            display: grid;
+            grid-template-columns: auto auto auto auto;
+            gap: 120px;
+            text-align: center;
+            justify-content: center;
+            padding: 20px;
+        }
+        .images h5, .images1 h5{
+            color: rgb(196, 39, 39);
+            text-align: center;
+        }
+        .images img, .images1 img,.images2 img,.images3 img,.images4 img{
+            width: 200px;
+            height: 200px;
+            display: block;
+            margin: auto;
+           
+        }
+        .box,.box1,.box2{
+            background-color: rgb(162, 91, 40);
+            text-align: center;
+            margin: 20px auto;
+            padding: 10px;
+            width: 200px;
+            color: white;
+            font-weight: bold;
+         } 
+          
+.footer-container {
+      display: grid;
+      grid-template-columns: auto auto auto auto auto;
+      background: rgb(64, 36, 17);
+      color: white;
+      font-size: 20px;
+      padding: 20px;
+      gap: 50px;
+    }
+
+    .footer-container p {
+      white-space: pre-line;
+      margin: 0;
+    }
+
+    h4, h6 {
+      margin: 10px 0;
+    }
+
+    </style>
+</head>
+<body>
+
+  <div class="navbar">Use code 'FAB10' & get FLAT 10% OFF* on min. purchase of ₹999/- Learn more</div>
+   
+  <div class="min-navbar">
+     <div class="logo">
+         <img src="/banner/logo  house of canday.avif" alt="">
+     </div>
+ <div class="content">
+     <nav>
+       <ul>
+         <li><a href="#">Home</a></li>
+         <li class="dropdown">
+           <a href="#" class="dropbtn">Buy Candy</a>
+           <div class="dropdown-content">
+             <a href="chocolate-bars.html">Chocolate Bars</a>
+             <a href="All candy.html">All candy</a>
+             <a href="New Arrivals.html">New Arrivals</a>
+             <a href="Bestseller.html">Bestseller</a>
+             <a href="Crazy Candy.html">Crazy Candy</a>
+             <a href="Chocolates.html">Chocolates</a>
+             <a href="Chombos.html">Chombos</a>
+             
+
+           </div>
+         </li>
+         <li><a href="gift-boxes.html">Gift Boxes</a></li>
+         <li><a href="merchandise.html">Merchandise</a></li>
+         <li><a href="order-in-bulk-20-off.html">Order in Bulk 20% OFF</a></li>
+         <li><a href="gift-voucher.html">Gift Voucher</a></li>
+   
+         <li class="dropdown">
+           <a href="#" class="dropbtn">Events</a>
+           <div class="dropdown-content">
+             <a href="birthday-parties.html">birthday-parties</a>
+             <a href="baby-showers.html">baby-showers</a>
+             <a href="corporate-events.html">corporate-events</a>
+             </div>
+         </li>
+         <li><a href="own-a-franchise.html">Own a Franchise</a></li>
+         <li><a href="Store Locator.html">Store Locator</a></li>
+       </ul>
+     </nav>
+   </div>
+   <div class="icons">
+
+     <i class="fa-solid fa-magnifying-glass"></i>
+     <i class="fa-regular fa-user"></i>
+
+     </div>
+</div>
+
+       <div class="slideshow">
+        <img src="/banner/new arrival banner1.webp" class="slide slide1" alt="Banner 1">
+        <img src="/banner/new arrival banner2.webp" class="slide slide2" alt="Banner 2">
+        <img src="/banner/new arrival banner3.webp" class="slide slide3" alt="Banner 3">
+        <img src="/banner/New_Arrival_Banner.webp" class="slide slide4" alt="Banner 4">
+      </div>
+    
+    <div class="heading">
+        <h1>Trending Now</h1>
+    </div>
+    
+    <div class="images">
+        <div>
+            <img src="/gift boxes/candy emporium1.webp" alt="New Arrivals">
+            <p>Funny Faces Chewy Candy</p>
+            <h5>Rs.200.00</h5>
+        </div>
+        <div>
+            <img src="/gift boxes/gummy bear1.webp" alt="Chocolates">
+            <p>Double Dares Jelly Beans Cup</p>
+            <h5>Rs.200.00</h5>
+        </div>
+        <div>
+            <img src="/gift boxes/asorted veg1.webp" alt="Marshmallow">
+            <p>Candy Emporium Acrylic Bag-Non Veg</p>
+            <h5>Rs.1,199.00</h5>
+        </div>
+        <div>
+            <img src="/gift boxes/assorted veg1.webp" alt="New Arrivals Again">
+            <p>OG Lollipop (Pack of 3)</p>
+            <h5>Rs.300.00</h5>
+        </div>
+    </div>
+    
+    <div class="images1">
+        <div>
+            <img src="/gift boxes/fruit jellies1.webp" alt="New Arrivals">
+            <p>CCF Mini GumBall Machine - Set of 12</p>
+            <h5>Rs.2,400.00</h5>
+        </div>
+        <div>
+            <img src="/gift boxes/raspberry squeeze1.webp" alt="Chocolates">
+            <p>CCF Mini Jelly Beans Machine - Set of 12</p>
+            <h5>Rs.2,400.00</h5>
+        </div>
+        <div>
+            <img src="/gift boxes/fizzy cola1.webp" alt="Marshmallow">
+            <p>CCF Mini Gumball Machine</p>
+            <h5>Rs.400.00</h5>
+        </div>
+        <div>
+            <img src="/gift boxes/assorted non veg1.webp" alt="New Arrivals Again">
+            <p>Cola Bottle - 150 gm</p>
+            <h5>Rs.330.00</h5>
+        </div>
+    </div>
+
+    <div class="box">
+        <h1>SHOW MORE</h1>
+    </div>
+
+    <div class="heading">
+       <h1>Shop by Collection</h1>
+    </div>
+
+    <!-- <div class="newarrivals-container"> -->
+    <div class="newarrivals-container">
+    <div class="new arrivals">
+        <img src="/shop by collection/new arrivals1.webp" alt="Marshmallow">
+   </div>
+
+    
+    <div class="bestsellers">
+        <img src="/shop by collection/bestsellers2.webp" alt="Marshmallow">
+    </div>
+
+    <div class="marshmallow">
+        <img src="/shop by collection/marshmallow3.webp" alt="Marshmallow">
+    </div>
+
+    <div class="chocolates">
+        <img src="/shop by collection/chocolates4.webp" alt="Marshmallow">
+    </div>
+    </div>
+
+    <div class="heading">
+        <h1>Forever Favourites</h1>
+    </div>
+
+    <div class="images2">
+        <div>
+            <img src="/forever favourites/pink&white marshmallows1.webp" alt="New Arrivals">
+            <p>Pink & White Marshmallows</p>
+            <h5>From Rs.220.00</h5>
+        </div>
+        <div>
+            <img src="/forever favourites/dark chocolate almods1.webp" alt="Chocolates">
+            <p>Dark Chocolate Almonds</p>
+            <h5>From Rs.220.00</h5>
+        </div>
+        <div>
+            <img src="/forever favourites/fizzy cola bottle1.webp" alt="Marshmallow">
+            <p>Fizzy Cola Bottle</p>
+            <h5>From Rs.220.00</h5>
+        </div>
+        <div>
+            <img src="/forever favourites/raspberry1.webp" alt="New Arrivals Again">
+            <p>Raspberry</p>
+            <h5>From Rs.220.00</h5>
+        </div>
+    </div>
+
+    <div class="box1">
+        <p>SHOW MORE</p>
+    </div>
+
+    
+    <div class="heading1">
+        <h1>New Arrivals</h1>
+    </div>
+
+    <div class="images3">
+        <div>
+            <img src="/new arrivals1/gummy bears1.webp" alt="New Arrivals">
+            <p>Gummy Bears</p>
+            <h5>From Rs.220.00</h5>
+        </div>
+        <div>
+            <img src="/new arrivals1/pink&white marshmallows1.webp" alt="Chocolates">
+            <p>Pink & White Marshmallows</p>
+            <h5>From Rs.220.00</h5>
+        </div>
+        <div>
+            <img src="/new arrivals1/dark chocolate almonds1.webp" alt="Marshmallow">
+            <p>Dark Chocolate Almonds</p>
+            <h5>From Rs.220.00</h5>
+        </div>
+        <div>
+            <img src="/new arrivals1/raspberry1.webp" alt="New Arrivals Again">
+            <p>Raspberry</p>
+            <h5>From Rs.220.00</h5>
+        </div>
+    </div>
+
+    <div class="images4">
+        <div>
+            <img src="/new arrivals1/cola bottles1.webp" alt="New Arrivals">
+            <p>Cola Bottles</p>
+            <h5>From Rs.220.00</h5>
+        </div>
+        <div>
+            <img src="/new arrivals1/mini marshmallows jumbo1.webp" alt="Chocolates">
+            <p>Mini Marshmallows jumbo</p>
+            <h5>From Rs.220.00</h5>
+        </div>
+        <div>
+            <img src="/new arrivals1/fizzy chips1.webp" alt="Marshmallow">
+            <p>Fizzy Chips</p>
+            <h5>From Rs.220.00</h5>
+        </div>
+        <div>
+            <img src="/new arrivals1/fizzy peaches1.webp" alt="New Arrivals Again">
+            <p>Fizzy Peaches</p>
+            <h5>From Rs.220.00</h5>
+        </div>
+    </div>
+
+    <div class="box2">
+    <p>SHOW MORE</p>
+    </div>
+    
+      <div class="footer-container">
+        <div>
+          <p><strong>Main Menu</strong><br>Home<br>Buy Candy<br>Crazy Candies<br>Merchandise<br>Special Orders<br>Events<br>Own a Franchise<br>Store Locator</p>
+        </div>
+        <div>
+          <p><strong>Events</strong><br>Birthday Parties<br>Baby Showers<br>Company Events<br>Custom Packaging<br>Wedding Gifts<br>Bulk Orders</p>
+        </div>
+        <div>
+          <p><strong>Customer Service</strong><br>About Us<br>FAQ<br>Contact Us<br>Return Policies<br>Privacy Policies<br>Blog<br>Store Locator<br>News<br>Terms & Conditions<br>Media Mentions</p>
+        </div>
+        <div><h4>SIGN UP FOR OUR NEWSLETTER</h4></div>
+        <div><h4>STAY CONNECTED</h4></div>
+        <div><h6>House Of Candy</h6></div>
+        <div><h4>Project Done By Um@ m@he$hw@ri</h4></div>
+      </div>
+    </body>
+    </html>
+    

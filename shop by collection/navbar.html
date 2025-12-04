@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <style>
+         body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #fff;
+    }
+    nav ul {
+      list-style-type: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+    }
+    nav ul li {
+      position: relative;
+    }
+     nav ul li a {
+      display: block;
+      color: black;
+      padding: 14px 20px;
+      text-decoration: none;
+    }
+    nav ul li a:hover {
+      background-color: #555;
+    }
+   .dropdown-content {
+      display: none;
+      position: absolute;
+      background-color: #444;
+      min-width: 200px;
+      z-index: 1;
+      top: 100%;
+      left: 0;
+    }
+    .dropdown-content a {
+      padding: 12px 16px;
+      color: white;
+      text-decoration: none;
+      display: block;
+    }
+
+    .dropdown-content a:hover {
+      background-color: #666;
+    }
+
+    .dropdown:hover .dropdown-content {
+      display: block;
+    }
+
+    .min-navbar{
+        display: flex;
+        justify-content: space-between;
+        background-color: rgb(236 236 236);
+    }
+    .navbar {
+            background: greenyellow;
+            padding: 15px;
+            color: white;
+            font-size: 20px;
+            height: 30px;
+            text-align: center; 
+    }
+
+.min-navbar .logo a {
+    font-weight: bold;
+    text-decoration: none;
+    color: black;
+}
+
+.icons {
+    font-size: 1.3rem;
+    /* border: 1px solid #000; */
+    text-align: center;
+    padding: 5px 0;
+}
+
+    /* Optional: Make the nav bar wrap cleanly */
+    @media (max-width: 768px) {
+      nav ul {
+        flex-direction: column;
+      }
+    }
+   
+    </style>
+</head>
+<body>
+    
+    
+    <div class="navbar">Use code 'FAB10' & get FLAT 10% OFF* on min. purchase of ₹999/- Learn more</div>
+   
+     <div class="min-navbar">
+        <div class="logo">
+            <img src="/banner/logo  house of canday.avif" alt="">
+        </div>
+    <div class="content">
+        <nav>
+          <ul>
+            <li><a href="#">Home</a></li>
+            <li class="dropdown">
+              <a href="#" class="dropbtn">Buy Candy</a>
+              <div class="dropdown-content">
+                <a href="chocolate-bars.html">Chocolate Bars</a>
+                <a href="All candy.html">All candy</a>
+                <a href="New Arrivals.html">New Arrivals</a>
+                <a href="Bestseller.html">Bestseller</a>
+                <a href="Crazy Candy.html">Crazy Candy</a>
+                <a href="Chocolates.html">Chocolates</a>
+                <a href="Chombos.html">Chombos</a>
+                
+
+              </div>
+            </li>
+            <li><a href="gift-boxes.html">Gift Boxes</a></li>
+            <li><a href="merchandise.html">Merchandise</a></li>
+            <li><a href="order-in-bulk-20-off.html">Order in Bulk 20% OFF</a></li>
+            <li><a href="gift-voucher.html">Gift Voucher</a></li>
+      
+            <li class="dropdown">
+              <a href="#" class="dropbtn">Events</a>
+              <div class="dropdown-content">
+                <a href="birthday-parties.html">birthday-parties</a>
+                <a href="baby-showers.html">baby-showers</a>
+                <a href="corporate-events.html">corporate-events</a>
+                </div>
+            </li>
+            <li><a href="own-a-franchise.html">Own a Franchise</a></li>
+            <li><a href="Store Locator.html">Store Locator</a></li>
+          </ul>
+        </nav>
+      </div>
+      <div class="icons">
+
+        <i class="fa-solid fa-magnifying-glass"></i>
+        <i class="fa-regular fa-user"></i>
+
+        </div>
+</div>
+</body>
+</html>

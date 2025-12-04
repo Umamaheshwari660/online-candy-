@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+/* === Product Grid Styling === */
+.images {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 40px;
+  padding: 40px;
+  text-align: center;
+  background-color: #fff8f0;
+}
+
+/* === Image Styling === */
+.images div {
+  position: relative;
+  overflow: hidden;
+  background-color: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  padding: 20px;
+  transition: transform 0.3s ease;
+}
+
+.images div:hover {
+  transform: translateY(-5px);
+}
+
+.images img {
+  width: 100%;
+  max-width: 200px;
+  height: auto;
+  transition: opacity 0.3s ease;
+  display: block;
+  margin: 0 auto;
+}
+
+.hover-img {
+  position: absolute;
+  top: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  opacity: 0;
+  pointer-events: none;
+}
+
+.images div:hover .main-img {
+  opacity: 0;
+}
+
+.images div:hover .hover-img {
+  opacity: 1;
+}
+
+/* === Button Styling === */
+.add-to-cart {
+  margin-top: 12px;
+  padding: 10px 16px;
+  background-color: #ff4081;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background-color 0.3s ease;
+}
+
+.add-to-cart:hover {
+  background-color: #e73370;
+}
+
+/* === Text Styling === */
+.images p {
+  margin: 12px 0 6px;
+  font-size: 15px;
+  font-weight: 500;
+  color: #333;
+}
+
+.images h5 {
+  font-size: 16px;
+  color: #666;
+  margin: 0;
+}
+
+/* === Responsive Fixes === */
+@media (max-width: 768px) {
+  .images {
+    grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+    gap: 24px;
+    padding: 20px;
+  }
+
+  .images img {
+    max-width: 150px;
+  }
+}
+
+
+    </style>
+</head>
+<body>
+    
+    <div class="images">
+        <div>
+            <img src="/TNnew arrivals/funny faces1.webp" alt="New Arrivals" class="main-img">
+            <img src="/TNnew arrivals/funny faces2.webp" alt="New Arrivals Hover" class="hover-img">
+            <button class="add-to-cart">Add to Cart</button>
+            <p>Funny Faces Chewy Candy</p>
+            <h5>Rs.200.00</h5>
+        </div>
+    
+        <div>
+            <img src="/TNnew arrivals/double dares1.webp" alt="Chocolates" class="main-img">
+            <img src="/TNnew arrivals/double dares2.webp" alt="Chocolates Hover" class="hover-img">
+            <button class="add-to-cart">Add to Cart</button>
+            <p>Double Dares Jelly Beans Cup</p>
+            <h5>Rs.200.00</h5>
+        </div>
+    
+        <div>
+            <img src="/TNnew arrivals/canday emporium1.webp" alt="Marshmallow" class="main-img">
+            <img src="/TNnew arrivals/candy emporium2.webp" alt="Marshmallow Hover" class="hover-img">
+            <button class="add-to-cart">Add to Cart</button>
+            <p>Candy Emporium Acrylic Bag-Non Veg</p>
+            <h5>Rs.1,199.00</h5>
+        </div>
+  
+        <div>
+          <img src="/TNnew arrivals/og lolipop1.webp" alt="Marshmallow" class="main-img">
+          <img src="/TNnew arrivals/og lolipop2.webp" alt="Marshmallow Hover" class="hover-img">
+          <button class="add-to-cart">Add to Cart</button>
+          <p>Candy Emporium Acrylic Bag-Non Veg</p>
+          <h5>Rs.1,199.00</h5>
+      </div>
+  
+      <div>
+        <img src="/TNnew arrivals/beans machine1.webp" alt="New Arrivals" class="main-img">
+        <img src="/TNnew arrivals/beans machine2.webp" alt="New Arrivals Hover" class="hover-img">
+        <button class="add-to-cart">Add to Cart</button>
+        <p>CCF mini GumBall Machinee Set of 12</p>
+        <h5>Rs.200.00</h5>
+    </div>
+  
+    <div>
+        <img src="/TNnew arrivals/gumball machine1.webp" alt="Chocolates" class="main-img">
+        <img src="/TNnew arrivals/gumball machine2.webp" alt="Chocolates Hover" class="hover-img">
+        <button class="add-to-cart">Add to Cart</button>
+        <p>CCF mini Jelly Machinee Set of 12</p>
+        <h5>Rs.200.00</h5>
+    </div>
+  
+      <div>
+        <img src="/TNnew arrivals/ccf mini gumball machine1.webp" alt="Marshmallow" class="main-img">
+        <img src="/TNnew arrivals/ccf mini gumball machine2.webp" alt="Marshmallow Hover" class="hover-img">
+        <button class="add-to-cart">Add to Cart</button>
+        <p>CCF Gumball Machinee</p>
+        <h5>Rs.1,199.00</h5>
+    </div>
+  
+    <div>
+      <img src="/TNnew arrivals/cola bottle1.webp" alt="Marshmallow" class="main-img">
+      <img src="/TNnew arrivals/cola bottle2.webp" alt="Marshmallow Hover" class="hover-img">
+      <button class="add-to-cart">Add to Cart</button>
+      <p>Cola Bottle 150 gm</p>
+      <h5>Rs.1,199.00</h5>
+  </div>
+  </div>
+</body>
+</html>
